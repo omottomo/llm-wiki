@@ -2,7 +2,7 @@
 title: AI 코딩 에이전트 — 카테고리
 type: overview
 created: 2026-09-22
-updated: 2026-09-22
+updated: 2026-12-01
 sources: []
 tags: [카테고리, 하네스엔지니어링, 에이전틱코딩, AI코딩]
 ---
@@ -36,6 +36,7 @@ tags: [카테고리, 하네스엔지니어링, 에이전틱코딩, AI코딩]
 - [[concepts/on-device-ai|온디바이스 AI]] — Gemma 4로 API 비용 0
 - [[concepts/developer-role-change|개발자 역할의 변화]] — 선수→감독, 일자리 논쟁
 - [[concepts/llm-basics|LLM 기초]] — 트랜스포머·어텐션·RLHF
+- [[concepts/ai-model-benchmarks|AI 모델 벤치마크 읽는 법]] — 측정 주체·추론 강도·대체 응답·과제당 비용 네 가지 확인법
 
 ## 엔티티
 - [[entities/claude-code|Claude Code]] — Anthropic의 에이전틱 코딩 CLI
@@ -47,6 +48,11 @@ tags: [카테고리, 하네스엔지니어링, 에이전틱코딩, AI코딩]
 - [[entities/google-gemma|구글 Gemma]] — 구글 온디바이스 모델(Gemma 4)
 - [[entities/anthropic|Anthropic]] — Claude/Claude Code 개발사
 - [[entities/openai|OpenAI]] — Codex/GPT 개발사
+- [[entities/claude-fable|Claude Fable]] — Anthropic 최상위 모델. 5.2에서 무엇이 좋아졌나
+- [[entities/claude-mythos|Claude Mythos]] — Fable과 같은 모델의 검증 기관 전용판
+- [[entities/claude-opus|Claude Opus]] — Anthropic이 기본값으로 권하는 모델, 단가는 Fable의 절반
+- [[entities/google-gemini|Google Gemini]] — Gemini 4 Carbon, Fable 5.2의 직접 경쟁자
+- [[entities/artificial-analysis|Artificial Analysis]] — 모델을 같은 조건에서 재는 독립 벤치마크 기관
 - [[entities/vercel|Vercel]] — skills.sh 출시 주체
 - [[entities/andrej-karpathy|안드레이 카파시]] — Karpathy 가이드라인/65줄 CLAUDE.md 저자(자막상 "André Capaci" 오인식)
 - [[entities/boris-cherny|보리스 체르니]] — Claude Code 창시자, "거의 바닐라 세팅" 발언
@@ -59,6 +65,7 @@ tags: [카테고리, 하네스엔지니어링, 에이전틱코딩, AI코딩]
 - [[analysis/ai-coding-evolution|AI 코딩 패러다임의 진화]] — 프롬프트→컨텍스트→하네스→루프 4단계 진화 비교표
 - [[analysis/claude-md-decision-guide|CLAUDE.md 결정 가이드]] — 모순①(삭제 vs 3배)의 실천 가이드화
 - [[analysis/workflow-selection-guide|워크플로우 선택 가이드]] — 채팅/스킬/서브에이전트/배치/다이나믹/Goal 비교
+- [[analysis/fable-5-2-vs-frontier-models|Fable 5.2와 경쟁 모델 비교]] — 전작·Opus 5.5·GPT-6 Astra·Gemini 4 Carbon 대비 점수와 과제당 비용(2026-11)
 
 ## 출처
 - [[sources/youtube-HnvitMTkXro|#1 LLM 설명]] — 트랜스포머·어텐션·RLHF 기초(요약 버전)
@@ -88,6 +95,9 @@ tags: [카테고리, 하네스엔지니어링, 에이전틱코딩, AI코딩]
 - [[sources/youtube-z-3BRkxQ5GM|#25 루프 엔지니어링]] — 최신 트렌드
 - [[sources/youtube-lokHQ8_b5Rk|#30 하네스·루프·그래프 순서대로]] — 2026-08-09 흡수, sudoremove 대담. 2023 Auto-GPT부터 그래프 엔지니어링까지의 계보와 용어 기원 반전(모순②)
 - [[sources/youtube-SBLDc4R1d_E|#31 그래프 엔지니어링 실전]] — 2026-08-09 흡수, 코드팩토리. 노드·엣지·스테이트·컨디션과 패턴 4종, 상위 호환론(모순③)
+- [[sources/anthropic-fable-mythos-5-2|#57 Fable 5.2 공식 발표]] — 2026-12-01 흡수, Anthropic. Fable·Mythos 5.2 벤치마크·가격·안전
+- [[sources/aitimes-217196|#58 AI타임스 Fable 5.2]] — 2026-12-01 흡수, 독립 지수 1위 탈환과 과제당 비용
+- [[sources/artificialanalysis-fable-5-2-vs-gemini-4-carbon|#59 AA Fable 대 Gemini 비교]] — 2026-12-01 흡수, 추론 강도별 점수·비용·속도 독립 측정
 
 ## 함께 보기
 - [[categories/jev|Jev]] — 에이전트 앞단에 붙이는 판단 전용 모델

@@ -18,7 +18,7 @@ tags: [색인, 카탈로그]
 
 ## 카테고리
 
-- [[categories/ai-coding-agents|AI 코딩 에이전트]] — 프롬프트에서 하네스로, 다시 루프와 그래프로. 도구·인물·논쟁까지 (65쪽)
+- [[categories/ai-coding-agents|AI 코딩 에이전트]] — 프롬프트에서 하네스로, 다시 루프와 그래프로. 도구·인물·논쟁까지 (74쪽)
 - [[categories/infrastructure|인프라와 웹 기술]] — 코드형 인프라, Terraform, 쿠버네티스, DNS, GraphQL (25쪽)
 - [[categories/virtualization|가상화]] — 하이퍼바이저·KVM·Xen과 작동 원리, 컨테이너와의 대비 (16쪽)
 - [[categories/git|Git과 버전 관리]] — 객체 모델과 명령 그룹별 차이, merge vs rebase (16쪽)
