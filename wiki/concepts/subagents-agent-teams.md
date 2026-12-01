@@ -2,8 +2,8 @@
 title: 서브에이전트 & 에이전트 팀
 type: concept
 created: 2026-06-23
-updated: 2026-08-03
-sources: [youtube-Gb2VMWrUmZ0, youtube-jKjbXXBahiY, youtube-DCsv0rKKrN4]
+updated: 2026-12-01
+sources: [youtube-Gb2VMWrUmZ0, youtube-jKjbXXBahiY, youtube-DCsv0rKKrN4, anthropic-fable-mythos-5-2]
 tags: [클로드코드, 서브에이전트, 에이전트팀, 오케스트레이션, 멀티에이전트]
 ---
 # 서브에이전트 & 에이전트 팀
@@ -69,6 +69,8 @@ tags: [클로드코드, 서브에이전트, 에이전트팀, 오케스트레이�
 하나의 마크다운보다 **서브에이전트 여러 개의 MD 파일을 만들어 "한 명의 팀장이 팀원들을 돌리는" 오케스트레이션 구조**가 더 효율적이고 좋은 답을 가져온다. 예를 들어 오케스트레이터 1 + 서브에이전트 6, 총 7개 구성이다. Opus 4.6과 확장 사고로 만들면 MD 파일을 더 잘 만든다 (→ [[sources/youtube-jKjbXXBahiY|#18 주식 에이전트 팀]]).
 
 실제로 주식 분석 에이전트 팀에서 에이전트 3개를 병렬 투입해 시장 리서치를 빠르게 진행하고 종합 보고서를 만들었다. "에이전트 팀스 개념이 어느 정도 접목됐다"는 평가다 (→ [[sources/youtube-jKjbXXBahiY|#18 주식 에이전트 팀]]).
+
+규모를 극단까지 키운 사례도 있다. Anthropic 엔지니어 한 명이 [[entities/claude-fable|Claude Fable]] 5.2로 서브에이전트 1,000개 이상을 조율해, 8일 만에 노트북에서 부팅되는 OS 프로토타입을 만들었다. 페르마의 마지막 정리 형식화에도 에이전트 약 1,000개를 리드·헬퍼 역할로 나눠 30시간을 돌렸다 (→ [[sources/anthropic-fable-mythos-5-2|#57 Fable 5.2 공식 발표]]). 둘 다 Anthropic 내부 시연이라 외부에서 검증되지는 않았다(2026-11 기준).
 
 ## 역할 분리 패턴 — 리서처 / 플래너 / 리뷰어
 
