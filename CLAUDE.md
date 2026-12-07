@@ -101,7 +101,6 @@ Trigger phrases are quoted in the language the user actually types them in. Matc
 **Code mode** (you are building the published site; rules: this file + `docs/rules/site-code.md`). Work is organized as **phases** under `docs/tasks/phase-{N}-{slug}/`:
 - When a plan is agreed, write it as `plan.md` and, once decomposed, a `prd.json` of atomic tasks (schema: `id/title/scope/kind/depends_on/acceptance/status/attempts`).
 - Then **execute the tasks directly** in this session — gate on the verification order in `docs/rules/site-code.md` (lint → build → `verify_site.py`) and commit per task; append **one** `site` line to `docs/log.md` at phase close-out.
-- *(History: the `my-skills` plugin once supplied `create-prd-json` and an `orchestrate` planner/evaluator/builder team for this; that flow is retired and its `.claude/orchestrate.md` adapter was deleted 2026-07-20 — code-mode phases are executed directly in-session.)*
 
 **Git:** before any commit, branch, push, or PR, read `docs/rules/git.md` and follow it.
 
