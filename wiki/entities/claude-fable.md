@@ -2,8 +2,8 @@
 title: Claude Fable
 type: entity
 created: 2026-12-01
-updated: 2026-12-01
-sources: [anthropic-fable-mythos-5-2, aitimes-217196, artificialanalysis-fable-5-2-vs-gemini-4-carbon]
+updated: 2026-12-07
+sources: [anthropic-fable-mythos-5-2, aitimes-217196, artificialanalysis-fable-5-2-vs-gemini-4-carbon, youtube-rCl_DAxP2cI]
 aliases: [Fable, 페이블, Fable 5.2, claude-fable-5-2]
 tags: [클로드, 페이블, AI모델, Anthropic]
 ---
@@ -30,7 +30,7 @@ tags: [클로드, 페이블, AI모델, Anthropic]
 | 가격 (입력/출력, 100만 토큰당) | $10 / $50 | $8 / $40 | 20% 인하 |
 | 안전장치 차단 빈도 | 기준 | 약 55% 감소 | 오탐 감소 |
 
-수치는 2026-11 기준 Anthropic 자체 측정이다 (→ [[sources/anthropic-fable-mythos-5-2|#57 Fable 5.2 공식 발표]]·[[sources/aitimes-217196|#58 AI타임스 Fable 5.2]]). 5.1 가격은 외부 검증에서 확인한 값이다.
+수치는 2026-11 기준 Anthropic 자체 측정이다 (→ [[sources/anthropic-fable-mythos-5-2|#57 Fable 5.2 공식 발표]]·[[sources/aitimes-217196|#58 AI타임스 Fable 5.2]]). 5.1 가격은 독립 보도와 대조해 확인한 값이다.
 
 쉽게 말하면 "더 잘하고, 더 싸지고, 덜 막는다"는 세 방향의 개선이다. 다만 Medium 강도(Claude 앱·Claude Code 기본값)에서 토큰을 덜 쓰게 된 점도 실사용 비용에는 크게 작용한다 (→ [[sources/anthropic-fable-mythos-5-2|#57 Fable 5.2 공식 발표]]).
 
@@ -62,6 +62,7 @@ Fable 5.2는 직접 일하는 대신 **조언자(Advisor)** 나 **지휘자(Orch
 - **2026-11 프런티어 모델 비교의 기준점** — 경쟁 모델과 점수·비용을 나란히 놓은 분석 ([[analysis/fable-5-2-vs-frontier-models|Fable 5.2와 경쟁 모델 비교]])
 - **벤치마크 해석 사례** — 자체 측정·추론 강도·대체 응답이 점수를 어떻게 흔드는지 ([[concepts/ai-model-benchmarks|AI 모델 벤치마크 읽는 법]])
 - **대규모 서브에이전트 지휘** — 1,000개 이상을 조율한 사례 ([[concepts/subagents-agent-teams|서브에이전트 & 에이전트 팀]])
+- **컴퓨터 유즈 실사용 비교 (2026-09)** — 1회 실측에서 당시 Fable(5.1 추정)은 GPT-6 Astra보다 오클릭이 잦았다. 그림 그리기도 거칠었다 (→ [[sources/youtube-rCl_DAxP2cI|#63 Astra vs Fable 컴퓨터 유즈]]). OSWorld 2.1 표에서는 Fable 5.1이 Astra보다 높아 결과가 엇갈린다 (→ [[sources/anthropic-fable-mythos-5-2|#57 Fable 5.2 공식 발표]]) ([[concepts/computer-use|컴퓨터 유즈]])
 
 ## 함께 읽기
 

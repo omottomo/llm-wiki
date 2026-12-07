@@ -2,8 +2,8 @@
 title: 멀티 모델 워크플로우 (Codex 협업)
 type: concept
 created: 2026-06-23
-updated: 2026-12-01
-sources: [youtube-f0hcByvsyjU, youtube-hXlB1QstQ-Y, youtube-6MYZ7fMhKPY, anthropic-fable-mythos-5-2, aitimes-217196]
+updated: 2026-12-07
+sources: [youtube-f0hcByvsyjU, youtube-hXlB1QstQ-Y, youtube-6MYZ7fMhKPY, anthropic-fable-mythos-5-2, aitimes-217196, youtube-O_hDTzkByG0]
 tags: [멀티모델, 코덱스, 모델조합, 비용절감, 적대적리뷰]
 ---
 
@@ -60,6 +60,12 @@ Fable 5.2는 조언자(Advisor)나 지휘자(Orchestrator)로 붙일 수도 있�
 3. 지적 사항을 플랜에 반영한 뒤 구현하고, 끝나면 코덱스 리뷰로 한 번 더 돌린다.
 
 한 사례에서 3라운드를 돌리자 인증 모델 누락, 셸 스크립트 처리 버그 등 14개 문제가 **플랜 단계에서** 잡혔다. 코드 짜기 전에 잡으면 수정 비용이 거의 없으므로 이 순서가 중요하다 (→ [[sources/youtube-f0hcByvsyjU|#20 코덱스 멀티 모델]]). [[concepts/harness-engineering|하네스 엔지니어링]] 영상에서도 "Claude Code와 Codex를 같이 쓰면 검증 작업의 성능이 크게 올라간다"고 보강된다 (→ [[sources/youtube-6MYZ7fMhKPY|#21 바이브에서 에이전틱으로]]).
+
+### 역할 배치 일화 — Codex는 구현보다 검수 쪽
+
+어느 모델에 어떤 칸을 맡기느냐도 결과를 가른다. 한 유튜버는 남는 Codex 사용량을 쓰려고 Claude를 지휘(오케스트레이터), Codex를 구현 담당으로 나눴다. Codex가 검색 기능을 구현했다고 보고하자 Claude는 검증 없이 넘어갔고, 직접 테스트하니 기능이 동작하지 않았다. 작업도 더 느렸다 (→ [[sources/youtube-O_hDTzkByG0|#60 멀티에이전트 쓸모]]).
+
+그 뒤로 그는 Claude가 직접 구현하고 Codex에는 검수를 맡긴다. 위의 "Claude가 만들고 Codex가 리뷰한다" 배치와 같은 결론이다. 다만 한 사람의 단일 사례(화자 일화)라 일반화는 이르다. 지휘와 구현을 나누는 것 자체의 위험은 [[concepts/subagents-agent-teams|서브에이전트 & 에이전트 팀]]의 의존성 기준에서 다룬다.
 
 ## 긴장③: Codex 병행 vs 보리스의 "바닐라 세팅"
 

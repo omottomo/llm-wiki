@@ -2,8 +2,8 @@
 title: "분석 — Fable 5.2와 경쟁 모델 비교 (2026-11)"
 type: analysis
 created: 2026-12-01
-updated: 2026-12-01
-sources: [anthropic-fable-mythos-5-2, aitimes-217196, artificialanalysis-fable-5-2-vs-gemini-4-carbon]
+updated: 2026-12-07
+sources: [anthropic-fable-mythos-5-2, aitimes-217196, artificialanalysis-fable-5-2-vs-gemini-4-carbon, youtube-rCl_DAxP2cI]
 tags: [분석, 페이블, AI모델, 벤치마크, 비용절감]
 ---
 
@@ -32,6 +32,8 @@ tags: [분석, 페이블, AI모델, 벤치마크, 비용절감]
 (→ [[sources/anthropic-fable-mythos-5-2|#57 Fable 5.2 공식 발표]]·[[sources/artificialanalysis-fable-5-2-vs-gemini-4-carbon|#59 AA Fable 대 Gemini 비교]])
 
 > 주의: 이 표는 Anthropic이 고른 벤치마크와 Anthropic의 측정이다. Gemini 4 Carbon의 FrontierCode 점수는 Medium 강도로 표기돼 있어 동일 조건이 아니다. GPT-6 Astra 가격은 이 위키가 확인한 자료에 없다.
+
+> 컴퓨터 사용(OSWorld)은 실사용과 방향이 엇갈린 기록이 있다. 2026-09 한 유튜버의 1회 실측에서는 당시 Fable(5.1 추정)이 GPT-6 Astra보다 오클릭이 잦고 그림도 거칠었다 (→ [[sources/youtube-rCl_DAxP2cI|#63 Astra vs Fable 컴퓨터 유즈]]). 버전과 조건이 달라 직접 비교는 어렵다. 자세한 내용은 [[concepts/computer-use|컴퓨터 유즈]].
 
 ### 전작(Fable 5.1) 대비
 

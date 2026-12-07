@@ -2,8 +2,8 @@
 title: AI 모델 벤치마크 읽는 법
 type: concept
 created: 2026-12-01
-updated: 2026-12-01
-sources: [anthropic-fable-mythos-5-2, aitimes-217196, artificialanalysis-fable-5-2-vs-gemini-4-carbon]
+updated: 2026-12-07
+sources: [anthropic-fable-mythos-5-2, aitimes-217196, artificialanalysis-fable-5-2-vs-gemini-4-carbon, youtube-fWb6j9N6Q6Q, youtube-bjM4BaHZlk0, youtube-rCl_DAxP2cI]
 aliases: [AI benchmark, LLM benchmark, reasoning effort]
 tags: [벤치마크, AI모델, 비용절감]
 ---
@@ -36,6 +36,8 @@ tags: [벤치마크, AI모델, 비용절감]
 
 **추론 강도**가 특히 중요하다. 같은 모델이라도 오래 생각하게 하면 점수가 오르고 토큰과 시간이 늘어난다. Fable 5.2는 Max에서 과제당 41.7분, Low에서 5.5분이 걸렸다 (→ [[sources/artificialanalysis-fable-5-2-vs-gemini-4-carbon|#59 AA Fable 대 Gemini 비교]]). 비유하자면 시험 시간을 무제한으로 준 학생과 10분만 준 학생의 점수를 나란히 놓는 셈이다.
 
+**벤치마크 버전**도 맞춰 봐야 한다. 같은 GPT-6 Astra라도 OpenAI 발표는 OSWorld 2.0 기준 72.6%를, Anthropic 비교표는 OSWorld 2.1 기준 79.5%를 적었다 (→ [[sources/youtube-rCl_DAxP2cI|#63 Astra vs Fable 컴퓨터 유즈]]·[[sources/anthropic-fable-mythos-5-2|#57 Fable 5.2 공식 발표]]). 버전이 다른 점수는 나란히 놓으면 안 된다.
+
 ## 단가가 아니라 과제당 비용
 
 토큰 단가는 토큰 한 개의 값일 뿐이다. 실제 비용은 단가 × 쓴 토큰 수다. Opus 5.5는 단가가 Fable 5.2의 절반이다. 그런데 FrontierCode 2.0에서 비슷한 점수(45%대)를 낼 때 과제당 비용은 Opus 5.5 Max가 12.82달러, Fable 5.2 High가 6.72달러였다 (→ [[sources/aitimes-217196|#58 AI타임스 Fable 5.2]]).
@@ -46,8 +48,29 @@ tags: [벤치마크, AI모델, 비용절감]
 
 종합 1위가 모든 분야 1위는 아니다. Fable 5.2는 Artificial Analysis 지능 지수 1위지만, 업무 자동화·터미널 작업·문서 처리 평가에서는 Gemini 4 Carbon에 졌다 (→ [[sources/artificialanalysis-fable-5-2-vs-gemini-4-carbon|#59 AA Fable 대 Gemini 비교]]). 내 작업과 가장 닮은 개별 평가를 찾아 보는 편이 낫다.
 
+## 순위표마다 1위가 다르다
+
+같은 분야라도 어느 순위표를 보느냐에 따라 1위가 바뀐다. 측정 방식도, 순위에 오른 모델 목록도 서로 다르기 때문이다.
+
+### 같은 분야, 다른 1위
+
+2026-12 기준 오픈 모델 이미지 생성은 Artificial Analysis에서 Ming Image Design이, Arena에서 Qwen-Image 2.1이 1위였다 (→ [[sources/youtube-fWb6j9N6Q6Q|#62 분야별 오픈모델 1위]]). 그런데 Ming은 아직 Arena에 오르지 않아 두 모델을 같은 표에서 비교할 수 없다. 영어 받아쓰기도 Artificial Analysis 1위와 Hugging Face 순위표 1위가 엇갈렸다 (→ [[sources/youtube-fWb6j9N6Q6Q|#62 분야별 오픈모델 1위]]).
+
+한마디로, "1위"라는 말을 들으면 **어느 표의 1위인지**부터 물어야 한다. 순위표에 없는 모델은 지는 것이 아니라 아예 비교되지 않은 것이다.
+
+### 오차보다 작은 차이는 순위가 아니다
+
+한국어 음성 합성 순위에서 1위와 2위의 오류율은 2.28%와 2.32%였다 (→ [[sources/youtube-fWb6j9N6Q6Q|#62 분야별 오픈모델 1위]]). 목소리 복제 순위에서는 두 모델의 점수 차가 오차보다 작아 사실상 동률이었다. 같은 영상은 이 순위가 사람 투표가 아닌 **자동 측정**이라는 점도 감안하라고 짚는다.
+
+> 영상이나 기사로 옮겨진 점수는 원 순위표와 다를 수 있다. 한 영상은 Kimi K3.1 Pro의 지능 지수를 46.6점, 터미널 코딩을 68.2%로 소개했다 (→ [[sources/youtube-fWb6j9N6Q6Q|#62 분야별 오픈모델 1위]]). 독립 보도로는 지수 v5 기준 46점, Terminal-Bench 4.0 기준 67.2%였다. 지수 버전과 측정 시점을 같이 적어 둬야 하는 이유다.
+
+### 사람 기준선이 있으면 숫자가 읽힌다
+
+점수만으로는 얼마나 잘하는 건지 감이 오지 않는다. 사람 전문가 점수가 함께 있으면 다르다. 박사급 과학 문제 시험 GPQA에서 2023년 GPT-4는 39%, 해당 분야 전문가는 65%(명백한 실수를 빼면 74%)였다 (→ [[sources/youtube-bjM4BaHZlk0|#66 AI 원리 4가지]]). 이런 기준선이 있으면 "전문가를 넘었다"는 주장을 직접 따져 볼 수 있다.
+
 ## 함께 읽기
 
 - [[analysis/fable-5-2-vs-frontier-models|Fable 5.2와 경쟁 모델 비교]] — 이 읽는 법을 실제로 적용한 비교
 - [[entities/artificial-analysis|Artificial Analysis]] — 대표적인 독립 측정 기관
 - [[concepts/multi-model-workflow|멀티 모델 워크플로우]] — 비용을 보고 모델을 나눠 쓰는 실전
+- [[concepts/open-weight-models|오픈 웨이트 모델]] — 순위보다 라이선스·VRAM이 먼저 걸러 내는 오픈 모델 고르기

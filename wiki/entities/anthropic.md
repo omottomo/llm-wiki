@@ -2,8 +2,8 @@
 title: Anthropic
 type: entity
 created: 2026-06-23
-updated: 2026-12-01
-sources: [youtube-dYXHJKnIT_I, youtube-hXlB1QstQ-Y, youtube-DrekqeDlO1w, anthropic-fable-mythos-5-2, aitimes-217196]
+updated: 2026-12-07
+sources: [youtube-dYXHJKnIT_I, youtube-hXlB1QstQ-Y, youtube-DrekqeDlO1w, anthropic-fable-mythos-5-2, aitimes-217196, youtube-iI1k9-VzQMY, youtube-O_hDTzkByG0]
 tags: [조직, AI기업, Claude]
 ---
 # Anthropic
@@ -35,6 +35,8 @@ Anthropic은 자사 핵심 코드베이스에 병합되는 변경의 90% 이상�
 - [[entities/boris-cherny|보리스 체르니]](Claude Code 창시자)가 소속된 회사다 (→ [[sources/youtube-hXlB1QstQ-Y|#17 800시간 9가지 팁]]).
 - Anthropic의 공식 하네스 문서가 학습 자료로 반복 참조된다. "공식 하네스 문서를 100번 읽어라"는 말까지 나온다 (→ [[sources/youtube-DrekqeDlO1w|#14 하네스 문서 100번]]).
 - 2026-11-09 Fable 5.2·Mythos 5.2를 공개하며 독립 지능 지수 1위에 올랐다 (→ [[sources/anthropic-fable-mythos-5-2|#57 Fable 5.2 공식 발표]]·[[sources/aitimes-217196|#58 AI타임스 Fable 5.2]]). 경쟁 모델과의 비교는 [[analysis/fable-5-2-vs-frontier-models|Fable 5.2와 경쟁 모델 비교]]에 있다.
+- 검색 쪽 실험도 공개했다. 문서 조각마다 원래 문서의 맥락을 붙이는 기법이 contextual retrieval이다. 여기에 키워드 검색(BM25)과 리랭킹을 더해 상위 20개 검색 실패율을 5.7%에서 1.9%로 줄였다고 밝혔다 (→ [[sources/youtube-iI1k9-VzQMY|#67 임베딩과 RAG]]). [[concepts/rag|RAG]] 참조.
+- 멀티에이전트에는 점점 신중해졌다. 2025-06에는 리서치용 멀티에이전트 시스템의 성과를 공개했다. 그러나 2026-01에는 "대부분은 에이전트 하나로 충분"하다는 지침을 냈다. 2026-10에는 서브에이전트를 메인 루프로 되접는 사례도 소개했다 (→ [[sources/youtube-O_hDTzkByG0|#60 멀티에이전트 쓸모]]). [[concepts/subagents-agent-teams|서브에이전트 & 에이전트 팀]] 참조.
 
 ## 함께 읽기
 

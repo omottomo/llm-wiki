@@ -2,8 +2,8 @@
 title: Artificial Analysis
 type: entity
 created: 2026-12-01
-updated: 2026-12-01
-sources: [artificialanalysis-fable-5-2-vs-gemini-4-carbon, aitimes-217196]
+updated: 2026-12-07
+sources: [artificialanalysis-fable-5-2-vs-gemini-4-carbon, aitimes-217196, youtube-fWb6j9N6Q6Q]
 aliases: [AA, AAII, Artificial Analysis Intelligence Index]
 tags: [조직, 벤치마크]
 ---
@@ -26,6 +26,7 @@ tags: [조직, 벤치마크]
 
 - **독립 비교의 근거** — Fable 5.2와 Gemini 4 Carbon을 같은 잣대에서 비교 ([[analysis/fable-5-2-vs-frontier-models|Fable 5.2와 경쟁 모델 비교]])
 - **벤치마크 해석법의 예** — 점수와 과제당 비용을 함께 보는 방식 ([[concepts/ai-model-benchmarks|AI 모델 벤치마크 읽는 법]])
+- **오픈 모델 순위의 근거** — 2026-12 분야별 오픈 모델 영상이 가장 많이 기대는 순위표다. 다만 옮겨 온 점수가 원 순위표와 어긋난 예도 있다(Kimi K3.1 지수: 영상 46.6, 독립 보도 46) ([[concepts/open-weight-models|오픈 웨이트 모델]]) (→ [[sources/youtube-fWb6j9N6Q6Q|#62 분야별 오픈모델 1위]])
 
 ## 함께 읽기
 

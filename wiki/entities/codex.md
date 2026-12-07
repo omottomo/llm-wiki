@@ -2,8 +2,8 @@
 title: Codex (OpenAI)
 type: entity
 created: 2026-06-23
-updated: 2026-08-04
-sources: [youtube-f0hcByvsyjU]
+updated: 2026-12-07
+sources: [youtube-f0hcByvsyjU, youtube-O_hDTzkByG0]
 tags: [도구, 코딩에이전트, OpenAI]
 ---
 # Codex (OpenAI)
@@ -21,6 +21,7 @@ tags: [도구, 코딩에이전트, OpenAI]
 ## 이 위키에서의 등장
 - "Claude Code만 쓰면 망한다"는 주장과 함께, Codex를 병행해 서로의 약점을 보완하는 [[concepts/multi-model-workflow|멀티 모델 워크플로우]]가 제시된다 (→ [[sources/youtube-f0hcByvsyjU|#20 코덱스 멀티 모델]]).
 - 이는 [[entities/boris-cherny|보리스 체르니]]의 "거의 바닐라 세팅" 입장과 대비되는 긴장점을 만든다 (긴장③, → [[sources/youtube-f0hcByvsyjU|#20 코덱스 멀티 모델]]).
+- 역할 배치에 따라 결과가 갈린다는 일화도 있다. Claude가 지휘하고 Codex가 구현하게 했더니 검증이 빠졌고, 그 뒤로 화자는 Claude에게 구현을, Codex에게 검수를 맡긴다 (→ [[sources/youtube-O_hDTzkByG0|#60 멀티에이전트 쓸모]]).
 
 ## 함께 읽기
 

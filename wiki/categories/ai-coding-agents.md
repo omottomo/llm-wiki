@@ -2,7 +2,7 @@
 title: AI 코딩 에이전트 — 카테고리
 type: overview
 created: 2026-09-22
-updated: 2026-12-01
+updated: 2026-12-07
 sources: []
 tags: [카테고리, 하네스엔지니어링, 에이전틱코딩, AI코딩]
 ---
@@ -37,6 +37,9 @@ tags: [카테고리, 하네스엔지니어링, 에이전틱코딩, AI코딩]
 - [[concepts/developer-role-change|개발자 역할의 변화]] — 선수→감독, 일자리 논쟁
 - [[concepts/llm-basics|LLM 기초]] — 트랜스포머·어텐션·RLHF
 - [[concepts/ai-model-benchmarks|AI 모델 벤치마크 읽는 법]] — 측정 주체·추론 강도·대체 응답·과제당 비용 네 가지 확인법
+- [[concepts/computer-use|컴퓨터 유즈]] — AI가 화면을 보고 클릭·입력으로 앱을 조작하는 기능. OSWorld 점수와 Astra·Fable 1회 실측이 엇갈리는 지점까지
+- [[concepts/design-document|설계 문서]] — 코드 전에 바꾸기 비싼 결정을 적는 문서. 언제 쓰나, 무엇을 적나, AI 시대의 프로토타입 대 문서 논쟁
+- [[concepts/ai-transformation|AX]] — 조직이 AI를 받아들이는 과정: 동경하게 만들기, 내부 전문가(에이블러) 육성, 스킬로 만든 가드레일
 
 ## 엔티티
 - [[entities/claude-code|Claude Code]] — Anthropic의 에이전틱 코딩 CLI
@@ -98,7 +101,12 @@ tags: [카테고리, 하네스엔지니어링, 에이전틱코딩, AI코딩]
 - [[sources/anthropic-fable-mythos-5-2|#57 Fable 5.2 공식 발표]] — 2026-12-01 흡수, Anthropic. Fable·Mythos 5.2 벤치마크·가격·안전
 - [[sources/aitimes-217196|#58 AI타임스 Fable 5.2]] — 2026-12-01 흡수, 독립 지수 1위 탈환과 과제당 비용
 - [[sources/artificialanalysis-fable-5-2-vs-gemini-4-carbon|#59 AA Fable 대 Gemini 비교]] — 2026-12-01 흡수, 추론 강도별 점수·비용·속도 독립 측정
+- [[sources/youtube-O_hDTzkByG0|#60 멀티에이전트 쓸모]] — 2026-12-07 흡수, 허드의 AI딸깍. 멀티에이전트를 쓸지 말지를 의존성으로 가르는 세 가지 점검. Anthropic·Cognition·Google/MIT 근거
+- [[sources/youtube-rCl_DAxP2cI|#63 Astra vs Fable 컴퓨터 유즈]] — 2026-12-07 흡수, 코드팩토리. GPT-6 Astra와 Claude Fable의 컴퓨터 유즈 1회 실측(Krita·Numbers·Keynote)
+- [[sources/youtube-7W0ec_bzDy0|#64 설계 문서 논쟁]] — 2026-12-07 흡수, 코딩하는기술사. Michael Lynch의 설계 문서 글과 Hacker News 논쟁 소개
+- [[sources/youtube-q60uZq14aoo|#69 AI 도입 조직의 문제]] — 2026-12-07 흡수, 하조은. 강남언니 CCO가 말하는 사내 AX 확산과 부작용(권한 요청 폭주), 보안·Productify 스킬
 
 ## 함께 보기
+- [[categories/ai-foundations|AI 원리와 모델]] — LLM 작동 원리, RAG, 오픈 모델 등 이 주제의 바탕
 - [[categories/jev|Jev]] — 에이전트 앞단에 붙이는 판단 전용 모델
 - [[categories/git|Git]] — 에이전트가 커밋을 쌓는 바탕
