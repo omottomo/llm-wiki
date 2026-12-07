@@ -45,12 +45,6 @@ tags: [가상화, 하이퍼바이저, 반가상화, 기초개념]
 - 모순: [[sources/geeksforgeeks-virtualization-types|#38 GfG 가상화 유형]]의 "가상화 이전에는 OS 하나" 서술. CP-40 기록이 이를 반박한다.
 - 신규: [[entities/xen|Xen]]·[[entities/qemu|QEMU]] 엔티티 페이지, [[concepts/virtualization-internals|가상화 작동 원리]] 개념 페이지가 이 자료로 생겼다.
 
-## 외부 검증 (2026-09-22, 웹)
-
-- **묶음 안에서 날짜가 어긋나는 곳이 있다.** Intel VT-x 첫 출시일을 "x86 virtualization" 문서는 2005-11-14로, "Virtualization" 문서는 2005-11-13으로 적는다. 프로세서 모델(Pentium 4 662·672)은 같다. [[concepts/virtualization-internals|가상화 작동 원리]]에는 더 상세한 x86 전용 문서 쪽 날짜를 쓰고 불일치를 본문에 밝혀 뒀다.
-- **명령 18개라는 수는 그대로 쓰되 단서를 붙였다.** 집계 기준에 따라 다른 수로 인용되는 사안이라, 개수 자체보다 "민감하지만 비특권인 명령이 존재한다"는 사실이 요점임을 본문에 적었다.
-- **2차 자료라는 점을 감안했다.** 원문 파일 머리말이 스스로 밝힌 방침대로, 여기서 얻은 사실 중 [[sources/xen-sosp-2003-paper|#41 Xen 논문 2003]]·[[sources/kernel-kvm-docs|#42 KVM 커널 문서]]·[[sources/virtio-and-firecracker-docs|#43 virtio·파이어크래커]]로 교차 확인되는 것을 우선했다.
-
 ## 출처 정보
 
 - raw: raw/wikipedia-virtualization-foundations.md

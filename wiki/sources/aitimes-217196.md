@@ -33,19 +33,7 @@ AI타임스가 [[entities/claude-fable|Claude Fable]] 5.2 출시를 전하며, �
 - 강화: [[sources/anthropic-fable-mythos-5-2|#57 Fable 5.2 공식 발표]]의 가격·벤치마크 수치를 그대로 재확인
 - 강화: [[concepts/multi-model-workflow|멀티 모델 워크플로우]] — "일반 업무는 절반 가격 Opus, 어려운 일만 Fable" 권고
 - 신규: [[entities/artificial-analysis|Artificial Analysis]], [[concepts/ai-model-benchmarks|AI 모델 벤치마크 읽는 법]]
-- 모순: 없음. 다만 지능 지수 순위는 이후 변동(아래 외부 검증)
-
-## 외부 검증 (2026-12-01, 웹)
-- 출처 자체: aitimes.com 기사, 임대준 기자, 2026-11-10 06:34 입력 확인 — https://www.aitimes.com/news/articleView.html?idxno=217196
-- AAII Fable 5.2 Max 65 vs Gemini 4 Carbon 60 — 확인 — https://artificialanalysis.ai/models/comparisons/claude-fable-5-2-vs-gemini-4-carbon · https://officechai.com/ai/anthropic-jumps-to-top-of-artificial-analysis-intelligence-index-with-fable-5-2-beats-gemini-4-carbon-by-5-points/
-- "Max·Xhigh·High가 1~3위 독식" — 검증 불가(시점 차이). 2026-12-01 현재 리더보드에는 GPT-6.2 Astra Max가 62점으로 Fable 5.2 Xhigh·High와 동점이다. 기사 시점에 GPT-6.2 Astra가 있었는지는 확인하지 못했다 — https://artificialanalysis.ai/models
-- HLE-Diamond Fable 5.2 80% — 확인(AA 80.2%). Gemini 69%는 검증 불가 — https://artificialanalysis.ai/models/comparisons/claude-fable-5-2-vs-gemini-4-carbon
-- "AAII 9개 평가 중 5개 1위" — 검증 불가. AA 비교 페이지는 Fable·Gemini 둘만 놓고 9개 중 6개 우위로 집계해 비교 대상이 다르다 — 같은 URL
-- Fable 5.1 AAII 49점, Opus 5.5 대비 출력 토큰 40% 절감 — 검증 불가(현재 AA 페이지에서 찾지 못함)
-- 100만 토큰 컨텍스트 — 확인(공식 발표엔 없음, AA·가격 집계 사이트 일치) — https://tokencost.app/models/claude-fable-5-2
-- 가격 $8/$40·20% 인하, Opus 5.5는 그 절반($4/$20) — 확인 — https://www.techrepublic.com/article/news-anthropic-claude-opus-5-5-pricing-performance/
-- FrontierCode 과제당 6.72달러 vs 12.82달러 — 확인(공식 발표의 "약 절반 비용"과 부합, 구체 금액은 공식 차트 출처로 추정)
-- 판정 집계: 확인 5 · 불일치 0 · 검증 불가 4
+- 모순: 없음. 다만 지능 지수 순위는 이후 변동했다. 2026-12-01 현재 리더보드에서는 GPT-6.2 Astra Max가 62점으로 Fable 5.2 Xhigh·High와 동점이다
 
 ## 출처 정보
 - raw: raw/aitimes-217196.md

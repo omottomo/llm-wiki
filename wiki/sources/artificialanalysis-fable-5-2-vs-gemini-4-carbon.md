@@ -47,14 +47,6 @@ tags: [페이블, 제미나이, 벤치마크, AI모델, 비용절감]
 - 신규: [[concepts/ai-model-benchmarks|AI 모델 벤치마크 읽는 법]] — 점수와 과제당 비용을 함께 봐야 하는 근거
 - 모순: 없음. 공식 발표의 Terminal-Bench-Science 74.6%와 이 페이지의 73.3%는 측정 주체 차이로 본다
 
-## 외부 검증 (2026-12-01, 웹)
-- 출처 자체: artificialanalysis.ai 도메인, 독립 벤치마크 기관의 공개 리더보드 확인. 같은 시기 별도 기사(artificialanalysis.ai/articles/claude-fable-5-2)는 404 — https://artificialanalysis.ai/models
-- 지수 65 대 60, 5점 차 — 확인 — https://officechai.com/ai/anthropic-jumps-to-top-of-artificial-analysis-intelligence-index-with-fable-5-2-beats-gemini-4-carbon-by-5-points/
-- 과제당 비용 약 3.4배 — 확인 — https://fourweekmba.com/ai-fable-5-2-leads-ai-index-at-65-3-4x-gemini-4-carbons-cost/
-- Gemini 4 Carbon이 1위(58.3)라는 X 게시물은 리더보드와 맞지 않는다는 반론이 있음 — 같은 URL. 이 페이지 수치를 따른다
-- GPT-6.2 Astra 점수 — 출처마다 다름: SmartScope는 62, FourWeekMBA는 GPT-6 Astra Max 57로 적는다. 모델 버전이 달라 생긴 차이로 보인다 — https://smartscope.blog/en/blog/gemini-4-carbon-claude-fable-5-2-gpt-2026/
-- 판정 집계: 확인 2 · 불일치 0 · 검증 불가 1(GPT 계열 점수)
-
 ## 출처 정보
 - raw: raw/artificialanalysis-fable-5-2-vs-gemini-4-carbon.md
 - URL: https://artificialanalysis.ai/models/comparisons/claude-fable-5-2-vs-gemini-4-carbon · https://artificialanalysis.ai/models

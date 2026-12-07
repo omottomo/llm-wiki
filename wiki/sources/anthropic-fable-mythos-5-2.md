@@ -60,19 +60,6 @@ Anthropic이 2026-11-09 공개한 [[entities/claude-fable|Claude Fable]] 5.2와 
 - 신규: [[entities/claude-fable|Claude Fable]], [[entities/claude-mythos|Claude Mythos]], [[entities/claude-opus|Claude Opus]], [[entities/google-gemini|Google Gemini]], [[concepts/ai-model-benchmarks|AI 모델 벤치마크 읽는 법]], [[analysis/fable-5-2-vs-frontier-models|Fable 5.2와 경쟁 모델 비교]]
 - 모순: 없음
 
-## 외부 검증 (2026-12-01, 웹)
-- 출처 자체: anthropic.com 도메인, 2026-11-09 게시 확인 — 출시일은 SD Times·9to5Mac·LLM Stats 보도와 일치 — https://sdtimes.com/ai/anthropic-introduces-claude-fable-5-2-mythos-5-2/ · https://9to5mac.com/2026/11/09/anthropic-upgrades-claude-with-new-fable-5-2-model-details-here/
-- Fable·Mythos가 같은 기반 모델, 안전장치·접근 범위만 다름 — 확인 — https://llm-stats.com/blog/research/claude-mythos-5-2-launch
-- 가격 $8/$40, Fable 5.1의 $10/$50에서 20% 인하 — 확인 — https://www.mindstudio.ai/blog/claude-fable-5-2-pricing-access · https://artificialanalysis.ai/models/comparisons/claude-fable-5-2-vs-gemini-4-carbon
-- 고속 모드 $16/$80 — 확인 — https://www.ayautomate.com/resources/claude-fable-5-2-pricing
-- FrontierCode 2.0 49.1 / 45.5 / 42.8 — 확인(제3자 보도가 같은 수치 전재; 독립 재측정은 Artificial Analysis의 FrontierCode-AA 2.0에서 Fable 5.2 49.1%) — https://www.techjuice.pk/?p=261676 · https://artificialanalysis.ai/models/comparisons/claude-fable-5-2-vs-gemini-4-carbon
-- CVE Rediscovery 89.6% / CyScenarioBench 76.3% — 확인(보도 일치, 단 원 측정은 Anthropic 내부) — https://llm-stats.com/blog/research/claude-mythos-5-2-launch
-- Terminal-Bench-Science 74.6% — 확인(근사): Artificial Analysis 독립 측정은 73.3%. 측정 주체·설정 차이 수준이다 — https://artificialanalysis.ai/models/comparisons/claude-fable-5-2-vs-gemini-4-carbon
-- 출력 최대 30% 고속화 — 검증 불가(벤더 주장만 존재)
-- 병합 코드의 90% 이상을 Claude가 작성 — 검증 불가(9to5Mac 등이 Anthropic 주장을 그대로 전함)
-- 26배 시작 속도, 1,000+ 서브에이전트 OS, 페르마 형식화, 블랙홀 문제 — 검증 불가(내부 시연; 블랙홀 건은 프리프린트가 있다고만 확인)
-- 판정 집계: 확인 7 · 불일치 0 · 검증 불가 3. 벤치마크 대부분이 자체 측정이라는 점을 감안해도 1차 출처로서 `high`.
-
 ## 출처 정보
 - raw: raw/anthropic-fable-mythos-5-2.md
 - URL: https://www.anthropic.com/claude-fable-and-mythos-5-2
