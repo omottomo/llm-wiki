@@ -1,8 +1,8 @@
 <!--
 Source summary page template (wiki/sources/<slug>.md).
 Structure keys are English; ALL content you fill in must be Korean.
-This is the canonical form of the inline template in docs/rules/wiki-content.md §1,
-extended with the 외부 검증 practice this wiki has adopted.
+This is the canonical form of the inline template in docs/rules/wiki-content.md §1.
+Second-pass verification results are reported in the terminal, not on this page (docs/rules/wiki-content.md §1.5).
 -->
 ---
 title: "영상/문서 제목 (한국어)"
@@ -30,9 +30,6 @@ tags: [태그1, 태그2]
 - 강화: [[...]] 의 어떤 주장을 뒷받침하는지
 - 모순: [[...]] 와 어떻게 충돌하는지 (양쪽 다 보존하고 명시적으로 플래그)
 - 신규: 이 소스로 새로 생긴 [[...]] 페이지/스텁
-
-## 외부 검증 (YYYY-MM-DD, 웹) <!-- optional — 자막 오인식 교정이나 웹 사실확인을 했을 때만 -->
-- (예: 자막의 "André Capaci"는 Andrej Karpathy로 확인 — <URL>)
 
 ## 출처 정보
 - raw: raw/<slug>.md

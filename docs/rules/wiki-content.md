@@ -55,9 +55,9 @@ change to it does not bump `updated` (§4.3).
 
 **`aliases` (concepts / entities, optional).** A YAML list of alternate names for the page —
 typically the English original term behind a Korean title (`title: 컨텍스트 엔지니어링` →
-`aliases: [context engineering]`), or a common abbreviation. Quartz reads `aliases` natively,
-so an alias makes the page findable by its English term in site search even though the title is
-Korean (the Korean-title rule in §4.4 otherwise hides the original term from search). Add one
+`aliases: [context engineering]`), or a common abbreviation. It records the original term that
+the Korean-title rule in §4.4 otherwise hides, so a grep for the English name finds the page.
+(`site/build.py` does not read the field — it was site-searchable only under Quartz.) Add one
 whenever a page's subject is widely known under a second name; leave it off otherwise. Not a
 citation surface — `[[...]]` links still target the slug.
 
@@ -77,7 +77,7 @@ citation surface — `[[...]]` links still target the slug.
   unchanged: their `## 한 줄 요약` is what the extractor reads there. A page with neither an
   opening section nor a lead yields an empty summary and renders with no description anywhere.
 - **Cross-links use wikilink syntax** `[[page-name]]` (compatible with Obsidian graph view).
-- **Every body wikilink MUST carry a Korean alias** — without one, Quartz renders the raw English slug (`harness-engineering`) in the middle of Korean prose. The alias is:
+- **Every body wikilink MUST carry a Korean alias** — without one, the raw English slug (`harness-engineering`) lands in the middle of Korean prose. The alias is:
   - for `sources/` pages → the target's frontmatter `label` (short, `#N` playlist prefix, no brackets/`$`/`|`);
   - for all other pages → the target's `title`, shortened deterministically: drop a leading `분석 — `, keep only the part before ` — ` / `: `, strip a trailing ` (...)`, keep only the part before ` / `. (e.g. `CLAUDE.md (컨텍스트 파일)` → `CLAUDE.md`.)
   - Inside markdown tables, escape the pipe: `[[page\|별칭]]`.
@@ -99,7 +99,7 @@ subject, and split with H3 whenever a section runs long (§1.2 rule 3).
 | `concepts/` | `## 한눈에 요약` → 자유 H2 → `## 함께 읽기` | 요약은 불릿 3~5개 |
 | `entities/` | `## 한눈에 요약` → 자유 H2 → `## 이 위키에서의 등장` → `## 함께 읽기` | 등장 절은 어떤 맥락에서 이 대상이 나오는지 |
 | `analysis/` | `## 결론 먼저` → `## 비교표` → 자유 H2 → `## 함께 읽기` | 결론은 인용구(`> `) 한두 문장 |
-| `sources/` | 아래 5개 헤딩 (변경 없음) | |
+| `sources/` | 아래 5개 헤딩 (2차 검증 결과는 페이지에 쓰지 않는다 — §1.5) | |
 
 `## 함께 읽기` is the single name for the closing link section. The older `## 관련 문서`,
 `## 같이 보기` and `## 연결` are retired — lint warns on them.
@@ -210,6 +210,39 @@ image whose file is missing or whose caption carries no licence marker (`CC BY`,
 licence text as found on the page, what it shows) in chat and writes nothing under `wiki/assets/`
 until the human approves. No general web image search — `wiki/` is public, and an unlicensed
 copy is a copyright exposure.
+
+### 1.5 Second-pass verification of ingested sources (2026-12-01)
+
+A source the user hands over — a URL or a file in `raw/` — is **not presumed true**. Links can be
+stale, wrong, mis-captioned or fabricated, and the wiki is public. So every ingest runs an
+independent check before writing (`wiki-ingest` step 1.5):
+
+- Verify the source itself (URL resolves to what it claims, author/date real) and every
+  **load-bearing claim** — proper nouns, numbers, versions, dates, prices, quotes, capability claims —
+  against a source **independent** of the one being ingested (official docs, specs, the primary
+  source it quotes, a `credibility: high` wiki page). A copy of the same claim is not independent.
+- Each claim is judged **확인 / 불일치 / 검증 불가**. Only 확인 claims are written as plain fact.
+  불일치 is written as the source's claim plus a `> ` contradiction callout keeping both sides
+  (core principle 4); 검증 불가 is marked as an unverified estimate.
+- The results are **reported to the user in the terminal, never written to the wiki**
+  (2026-12-07 — a per-claim verification list on every page hurt readability). Per source, the
+  report gives the source check, every checked claim with its verdict and verifying URL, caption
+  corrections, and the tally `확인 N / 불일치 N / 검증 불가 N`. Only the *outcome* reaches the page:
+  plain fact for 확인, the `> ` callout for 불일치, the 미검증 marker for 검증 불가, and corrected names
+  in prose. Do not add a `## 외부 검증` section; the legacy ones on pages from before 2026-12-07 are a
+  separate cleanup.
+- The verdict feeds `credibility` (§1): a 불일치 on a load-bearing claim means `low`. A source that
+  is largely false is not written at all until the user decides.
+
+### 1.6 Browser review gate before commit (2026-12-01)
+
+An ingest is not committed until the user has looked at the **rendered** pages and approved them
+(`wiki-ingest` step 4.7). The agent builds the site (`python3 site/build.py`), serves `site/dist/`
+locally (`python3 -m http.server -d site/dist 8000`), opens the main new page in the user's browser,
+posts the `localhost` URL of every created/changed page together with the full §1.5 verification report,
+and waits. Requested fixes are applied and rebuilt in a loop until the user approves; only then do
+the log line and the two commits (§3) happen. Like `wiki-refresh`'s gate (§5), this is a human gate:
+a bare-URL "알아서 넣어" ingest automates everything up to it, not past it.
 
 ### Source summary page (`sources/`) — required template
 
@@ -330,7 +363,7 @@ list that CI can see). `git status` at the repo root does **not** show `raw/` �
 
 Domain-specific rules accumulated so far:
 
-- Sources are auto-generated captions, so **speech-recognition errors are common** (e.g. "André Capaci" is really "Andrej Karpathy"). When a proper noun looks garbled, verify it via web search and record the correction on the source page under a section headed exactly `## 외부 검증 (date, 웹)`.
+- Sources are auto-generated captions, so **speech-recognition errors are common** (e.g. "André Capaci" is really "Andrej Karpathy"). When a proper noun looks garbled, verify it via web search, write the corrected form in the page prose, and list the correction in the terminal verification report (§1.5) — no `## 외부 검증` section on the page.
 - Channel attribution: if the channel or author cannot be confirmed, write `(불확인)` or `미상` on the page — never guess.
 - This domain changes monthly. The as-of dating rule in §1 is mandatory, and lint should treat claims older than ~6 months as candidates for re-verification.
 
@@ -386,9 +419,9 @@ ever collide. When wiki-lint's tag-hygiene report flags a new variant pair, add 
 
 ### 4.2 Source citations use the wikilink-alias form, never a bare `#N`
 
-Every in-body citation to a source must be a wikilink with an alias, per §1: `(→ [[sources/article-foo|라벨]])`. **Never write a bare `#7` or `#7번`** as a citation — a leading `#`
-followed by digits is exactly the syntax Quartz's tag plugin scans for, so a bare hash-number in
-body text gets parsed as a tag, not read as a citation. If you need to reference a source's
+Every in-body citation to a source must be a wikilink with an alias, per §1: `(→ [[sources/article-foo|라벨]])`. **Never write a bare `#7` or `#7번`** as a citation — `lint_wiki.py`
+rejects it, and only the wikilink form is recognised by the citation-chip parser described
+below. If you need to reference a source's
 playlist number in prose, embed it inside the wikilink alias (the `label` frontmatter field
 already carries this, e.g. `label: "#7 메타 엔지니어 실전편"`) rather than writing the hash mark
 loose in a sentence.
@@ -415,9 +448,9 @@ it to stay current? If no, don't bump the date.
 **This rule applies retroactively, and it is not cosmetic.** It was written 2026-07-13, after
 the readability pass that bumped 21 pages for what was purely alias/tag/josa formatting; those
 dates were restored to their pre-pass values on 2026-07-17. The reason to care: `updated` is
-what the site actually sorts by — `created-modified-date` reads `frontmatter` first (see
-`site/quartz.config.yaml`), so the "최근 변경" sidebar ranks on it. A formatting bump does not
-just break a convention, it evicts genuinely-updated pages from that list. When you find a past
+what the site actually sorts by — the 최근 갱신순 toggle on every listing reads it
+(`data-updated` in `site/build.py`). A formatting bump does not just break a convention, it
+pushes genuinely-updated pages down that order. When you find a past
 bump that no content change justifies, restore the previous value from git rather than leaving
 it — but confirm it is formatting-only by comparing the prose with every wikilink and citation
 paren stripped, because an alias-level diff looks like a content diff and is not.

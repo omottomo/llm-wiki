@@ -20,7 +20,7 @@ This is not a plain summary. The point is to **weave** the new information into 
   1. **Detect platform**: YouTube video URL → use `youtube-transcript-api` (see YouTube handling note below). All other URLs → fetch the page's full readable text (see `references/content-extraction-techniques.md`).
   2. Derive a slug from the URL: `tistory-1709`, `arxiv-2401-00001`, `devto-how-to-xxx`, `youtube-wr4nCMUy1dk`
   3. Save content to `raw/<slug>.md` — **this becomes the immutable source**
-  4. **Bare URL = "그냥 알아서 넣어"**: If the user sends only `wiki-ingest <URL>` with no further instructions, proceed directly to step 4 (write) without surfacing key points — the user explicitly wants full automation.
+  4. **Bare URL = "그냥 알아서 넣어"**: If the user sends only `wiki-ingest <URL>` with no further instructions, skip step 2 (surfacing key points) — the user explicitly wants full automation. Automation does **not** skip step 1.5 (second-pass verification) or step 4.7 (browser review gate); both still run.
   5. Proceed with step 1 treating `raw/<slug>.md` as the source file
 - If the user puts a file in `raw/` and asks to ingest → skip to step 1
 
@@ -55,6 +55,37 @@ Join segment texts with newlines (in time order) to produce a plain-text body be
 - Judge `credibility` (high|medium|low) per the rubric in `docs/rules/wiki-content.md` §1 — record it in the source page frontmatter (step 4.1).
 - If the source is **official documentation with an explicit licence** (e.g. kubernetes.io, CC BY 4.0), note any diagram URLs and the licence text as found on the page — candidates for the official-image exception in `docs/rules/wiki-content.md` §1.4. Do not download anything yet.
 
+### 1.5 Second-pass verification (2차 검증 — mandatory)
+A source the user hands over is **not presumed true** — a link can be outdated, wrong, mis-captioned or
+plain fabricated. Before anything is written to `wiki/`, verify it independently
+(rules: `docs/rules/wiki-content.md` §1.5).
+1. **The source itself.** Confirm the URL resolves to what it claims to be, and that the author / channel /
+   publication date are real. Attribution that cannot be confirmed is `미상` / `(불확인)` — never guessed.
+2. **Pick the load-bearing claims** — every claim the wiki pages will state as fact: proper nouns, numbers,
+   versions, dates, prices, quoted statements, "X does Y" capability claims. Not every sentence; the ones a
+   reader would act on or cite.
+3. **Check each against a source independent of the one being ingested** — official docs, specifications,
+   the primary source it quotes, or an existing `credibility: high` wiki page. Use web search / fetch.
+   Another article that merely repeats the same claim is not independent.
+4. **Classify** each claim:
+
+   | 판정 | Meaning | How it goes into the wiki |
+   |---|---|---|
+   | 확인 | An independent source agrees | Write it as fact, citing the source page as usual |
+   | 불일치 | An independent source says otherwise | Do **not** write the source's version as fact. Write it as "이 소스는 …라고 주장" with a `> ` 콜아웃 flagging the contradiction, recording both sides (core principle 4) |
+   | 검증 불가 | No independent source found either way | Write it marked as an estimate / 미검증 claim of this source |
+
+5. **Report the result in the terminal, not on the page** (`docs/rules/wiki-content.md` §1.5). Per source:
+   the source check, one line per checked claim (claim — 판정 — verifying URL), caption corrections, and the
+   tally. Keep the working notes outside the repo (e.g. a scratch file) until the report is posted.
+   **Never write a `## 외부 검증` section** — only the outcome (fact / `> ` 불일치 callout / 미검증 marker /
+   corrected names) goes into the wiki.
+6. **Feed it into `credibility`.** A 불일치 on a load-bearing claim, or an unconfirmable author with mostly
+   unverifiable claims, means `low`. If the source turns out to be largely false, or the URL is not what the
+   user said it was, **stop and tell the user before writing any page** — ask whether to ingest it as a
+   flagged `low` source or drop it.
+7. Post the full report at step 4.7 and repeat the tally at step 6 (확인 N / 불일치 N / 검증 불가 N), listing every 불일치.
+
 ### 2. Surface the key points with the user (optional but recommended)
 - Briefly tell the user 3–5 key takeaways and lightly agree on what to emphasize. Communicate in Korean.
 - If the user says "그냥 알아서 넣어," proceed directly.
@@ -83,11 +114,31 @@ Do these in order:
      `docs/rules/wiki-content.md` §2, then add one gateway line for it to `wiki/index.md`. A category page the index does
      not link covers nothing — lint fails the pages listed in it.
    - A page that straddles two subjects may be listed in both; do that only when it genuinely belongs to both.
-6. **Run `python3 scripts/lint_wiki.py` before committing.** It exits non-zero on a missing required heading or a
+6. **Polish, then lint.** First run the Korean polish pass required by `CLAUDE.md` §5 on every page
+   you created or substantially rewrote (protected spans byte-identical; revert any page where they differ).
+   Then **run `python3 scripts/lint_wiki.py` before committing.** It exits non-zero on a missing required heading or a
    leftover lead paragraph on any page you touched, and prints readability warnings (over-long sentence, H2 over
    1,200 chars) that do not affect the exit code but are worth fixing while the page is still open.
-7. Append one line to `docs/log.md`: `## [date] ingest | 자료 제목 — sources/xxx + concepts/yyy + concepts/zzz 갱신`
-8. Commit, one per ingest, in the shape `docs/rules/git.md` sets (English title, Korean body from `.claude/git-message-template.md`, `Task: <slug>` trailer); title `ingest: <slug> — <summary>`.
+7. **Browser review gate (human-gated — `docs/rules/wiki-content.md` §1.6).** Nothing is committed until the
+   user has looked at the rendered pages in a browser and approved them.
+   1. Build and serve the site locally (run the server in the background so the session keeps going):
+      ```bash
+      python3 site/build.py && python3 -m http.server -d site/dist 8000
+      ```
+      `build.py` must exit 0 (it fails on any broken internal link). If port 8000 is taken, use the next free one.
+   2. Open the main new page in the user's browser — `xdg-open` (on WSL, `wslview` or `explorer.exe` when
+      available) with `http://localhost:8000/sources/<slug>/`. If no browser can be opened from this
+      environment (e.g. a remote/Slack session), skip the open but still give the URLs.
+   3. Post, in Korean, the list of every page created or changed as clickable `http://localhost:8000/...`
+      URLs (path = the page's `wiki/` path without `.md`, with a trailing slash), plus the step 1.5
+      verification report (per source: claims, verdicts, URLs, tally) with every 불일치 first, so the user
+      knows what to look at. Then **stop and wait**.
+   4. If the user asks for changes, apply them, re-run `lint_wiki.py` and `build.py`, and ask again. Repeat
+      until the user approves ("좋아 / 승인 / OK / 커밋해").
+   5. After approval, stop the local server, then continue to step 4.8. If the user rejects the ingest
+      outright, leave the edits uncommitted and ask whether to revert them.
+8. Append one line to `docs/log.md`: `## [date] ingest | 자료 제목 — sources/xxx + concepts/yyy + concepts/zzz 갱신`
+9. Commit, one per ingest, in the shape `docs/rules/git.md` sets (English title, Korean body from `.claude/git-message-template.md`, `Task: <slug>` trailer); title `ingest: <slug> — <summary>`.
 
 > **Branch: `wiki-ingest`, always.** Never name a branch after the source (`ingest/youtube-<id>` is banned).
 > Start from the latest default branch (`git checkout -B wiki-ingest origin/main`); if a `wiki-ingest` PR is
@@ -113,6 +164,8 @@ Briefly tell the user (in Korean) what you created/changed (page list) and espec
 
 ## Notes
 - Never modify `raw/`.
+- Never skip step 1.5 or step 4.7, even for a bare-URL ingest or a batch — they are the two quality gates.
+  In a batch, verify each source separately but run one browser review over all of them before the commit.
 - Never fabricate facts without a source. If uncertain, say so.
 - If asked to ingest several sources at once, repeat the procedure per source, but consolidate shared pages once at the end.
 - If the source references another source worth reading later (but not now), add it to `docs/backlog.md` — the ingest backlog — rather than ingesting it inline. `docs/backlog.md` is a candidate queue, never citable as factual evidence.
