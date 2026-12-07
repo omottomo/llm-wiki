@@ -75,13 +75,16 @@ plain fabricated. Before anything is written to `wiki/`, verify it independently
    | 불일치 | An independent source says otherwise | Do **not** write the source's version as fact. Write it as "이 소스는 …라고 주장" with a `> ` 콜아웃 flagging the contradiction, recording both sides (core principle 4) |
    | 검증 불가 | No independent source found either way | Write it marked as an estimate / 미검증 claim of this source |
 
-5. **Record the result** on the source page under `## 외부 검증 (YYYY-MM-DD, 웹)` — one bullet per checked
-   claim: claim, 판정, the verifying URL. This section is **required for every ingest**, not optional.
+5. **Report the result in the terminal, not on the page** (`docs/rules/wiki-content.md` §1.5). Per source:
+   the source check, one line per checked claim (claim — 판정 — verifying URL), caption corrections, and the
+   tally. Keep the working notes outside the repo (e.g. a scratch file) until the report is posted.
+   **Never write a `## 외부 검증` section** — only the outcome (fact / `> ` 불일치 callout / 미검증 marker /
+   corrected names) goes into the wiki.
 6. **Feed it into `credibility`.** A 불일치 on a load-bearing claim, or an unconfirmable author with mostly
    unverifiable claims, means `low`. If the source turns out to be largely false, or the URL is not what the
    user said it was, **stop and tell the user before writing any page** — ask whether to ingest it as a
    flagged `low` source or drop it.
-7. Report the tally at step 4.7 and step 6 (확인 N / 불일치 N / 검증 불가 N), listing every 불일치.
+7. Post the full report at step 4.7 and repeat the tally at step 6 (확인 N / 불일치 N / 검증 불가 N), listing every 불일치.
 
 ### 2. Surface the key points with the user (optional but recommended)
 - Briefly tell the user 3–5 key takeaways and lightly agree on what to emphasize. Communicate in Korean.
@@ -111,7 +114,9 @@ Do these in order:
      `docs/rules/wiki-content.md` §2, then add one gateway line for it to `wiki/index.md`. A category page the index does
      not link covers nothing — lint fails the pages listed in it.
    - A page that straddles two subjects may be listed in both; do that only when it genuinely belongs to both.
-6. **Run `python3 scripts/lint_wiki.py` before committing.** It exits non-zero on a missing required heading or a
+6. **Polish, then lint.** First run the Korean polish pass required by `CLAUDE.md` §5 on every page
+   you created or substantially rewrote (protected spans byte-identical; revert any page where they differ).
+   Then **run `python3 scripts/lint_wiki.py` before committing.** It exits non-zero on a missing required heading or a
    leftover lead paragraph on any page you touched, and prints readability warnings (over-long sentence, H2 over
    1,200 chars) that do not affect the exit code but are worth fixing while the page is still open.
 7. **Browser review gate (human-gated — `docs/rules/wiki-content.md` §1.6).** Nothing is committed until the
@@ -126,7 +131,8 @@ Do these in order:
       environment (e.g. a remote/Slack session), skip the open but still give the URLs.
    3. Post, in Korean, the list of every page created or changed as clickable `http://localhost:8000/...`
       URLs (path = the page's `wiki/` path without `.md`, with a trailing slash), plus the step 1.5
-      verification tally and any 불일치 so the user knows what to look at first. Then **stop and wait**.
+      verification report (per source: claims, verdicts, URLs, tally) with every 불일치 first, so the user
+      knows what to look at. Then **stop and wait**.
    4. If the user asks for changes, apply them, re-run `lint_wiki.py` and `build.py`, and ask again. Repeat
       until the user approves ("좋아 / 승인 / OK / 커밋해").
    5. After approval, stop the local server, then continue to step 4.8. If the user rejects the ingest

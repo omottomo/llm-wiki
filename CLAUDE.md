@@ -126,3 +126,27 @@ This file stays minimal on purpose. Area-specific rules live in `docs/rules/` an
 - Site/code constraints the next session would rediscover the hard way → `docs/rules/site-code.md` → "Accumulated rules".
 - Rules that apply to **every** session regardless of mode → this file (keep it short).
 - Whenever a document under `docs/` is added, moved, or removed → update `docs/index.md`.
+
+---
+
+## 5. Korean polish after writing wiki prose
+
+Every time wiki prose is created or substantially rewritten — an ingest, a query file-back, a refresh,
+a restructure — run a Korean polish pass on each such page **before** lint and the browser review
+gate (`wiki-ingest` step 4.6). Small edits (a link, a single cited line) do not need it.
+
+- **Tool:** the `humanize-korean` skill — plugin `humanize-korean@im-not-ai` from the marketplace
+  `epoko77-ai/im-not-ai` (https://github.com/epoko77-ai/im-not-ai). Use the light route at conservative
+  strength, one call per page, as first applied on 2026-08-11 (see `docs/log.md`).
+- **Not installed?** Say so and ask the user whether to install it
+  (`/plugin marketplace add epoko77-ai/im-not-ai`, then `/plugin install humanize-korean@im-not-ai`) or
+  to skip polishing this time. Never skip silently.
+- **Protected spans must come out byte-identical:** frontmatter, headings, wikilinks, citation parens
+  `(→ [[...]])`, inline code, tables, Mermaid fences and their captions, URLs. Check by script; if any
+  differs, discard the polished version of that page. Strip any `<!-- HUMANIZE-SUMMARY` block the tool
+  leaves behind.
+- **Polish changes wording, never content:** facts, numbers, dates, as-of markers `(YYYY-MM 기준)`,
+  verdict callouts and attributions stay as they were. The register and plain-writing rules in
+  `docs/rules/wiki-content.md` §1.2–§1.3 still win over the tool's preferences (e.g. sourced claims
+  keep their assertive ending; the first summary bullet stays standalone, with no link or citation).
+- A polish pass alone changes no claim, so it does not bump `updated` (§4.3 of the content rules).

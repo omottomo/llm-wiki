@@ -99,7 +99,7 @@ subject, and split with H3 whenever a section runs long (§1.2 rule 3).
 | `concepts/` | `## 한눈에 요약` → 자유 H2 → `## 함께 읽기` | 요약은 불릿 3~5개 |
 | `entities/` | `## 한눈에 요약` → 자유 H2 → `## 이 위키에서의 등장` → `## 함께 읽기` | 등장 절은 어떤 맥락에서 이 대상이 나오는지 |
 | `analysis/` | `## 결론 먼저` → `## 비교표` → 자유 H2 → `## 함께 읽기` | 결론은 인용구(`> `) 한두 문장 |
-| `sources/` | 아래 템플릿 헤딩 (lint 는 기존 5개만 검사; `## 외부 검증` 은 2026-12-01 부터 신규 인제스트 필수 — §1.5) | |
+| `sources/` | 아래 5개 헤딩 (2차 검증 결과는 페이지에 쓰지 않는다 — §1.5) | |
 
 `## 함께 읽기` is the single name for the closing link section. The older `## 관련 문서`,
 `## 같이 보기` and `## 연결` are retired — lint warns on them.
@@ -224,10 +224,13 @@ independent check before writing (`wiki-ingest` step 1.5):
 - Each claim is judged **확인 / 불일치 / 검증 불가**. Only 확인 claims are written as plain fact.
   불일치 is written as the source's claim plus a `> ` contradiction callout keeping both sides
   (core principle 4); 검증 불가 is marked as an unverified estimate.
-- The results go on the source page under `## 외부 검증 (YYYY-MM-DD, 웹)`, which is now
-  **required on every newly ingested source page** (it was optional before, used only for caption
-  corrections). Pages ingested before 2026-12-01 are not back-filled. Lint does not check this
-  section yet — enforcing it is a code-mode follow-up (lint + fixtures, per `site-code.md`).
+- The results are **reported to the user in the terminal, never written to the wiki**
+  (2026-12-07 — a per-claim verification list on every page hurt readability). Per source, the
+  report gives the source check, every checked claim with its verdict and verifying URL, caption
+  corrections, and the tally `확인 N / 불일치 N / 검증 불가 N`. Only the *outcome* reaches the page:
+  plain fact for 확인, the `> ` callout for 불일치, the 미검증 marker for 검증 불가, and corrected names
+  in prose. Do not add a `## 외부 검증` section; the legacy ones on pages from before 2026-12-07 are a
+  separate cleanup.
 - The verdict feeds `credibility` (§1): a 불일치 on a load-bearing claim means `low`. A source that
   is largely false is not written at all until the user decides.
 
@@ -236,7 +239,7 @@ independent check before writing (`wiki-ingest` step 1.5):
 An ingest is not committed until the user has looked at the **rendered** pages and approved them
 (`wiki-ingest` step 4.7). The agent builds the site (`python3 site/build.py`), serves `site/dist/`
 locally (`python3 -m http.server -d site/dist 8000`), opens the main new page in the user's browser,
-posts the `localhost` URL of every created/changed page together with the §1.5 verification tally,
+posts the `localhost` URL of every created/changed page together with the full §1.5 verification report,
 and waits. Requested fixes are applied and rebuilt in a loop until the user approves; only then do
 the log line and the two commits (§3) happen. Like `wiki-refresh`'s gate (§5), this is a human gate:
 a bare-URL "알아서 넣어" ingest automates everything up to it, not past it.
@@ -255,7 +258,6 @@ keep the two in sync.
 - 강화: which claim in [[...]] this supports
 - 모순: conflicts with [[...]] — (how it conflicts)
 - 신규: new [[...]] introduced here
-## 외부 검증 (YYYY-MM-DD, 웹)   <- required since 2026-12-01 (§1.5)
 ## 출처 정보 (raw path, author, date, URL)
 ```
 
@@ -361,7 +363,7 @@ list that CI can see). `git status` at the repo root does **not** show `raw/` �
 
 Domain-specific rules accumulated so far:
 
-- Sources are auto-generated captions, so **speech-recognition errors are common** (e.g. "André Capaci" is really "Andrej Karpathy"). When a proper noun looks garbled, verify it via web search and record the correction on the source page under a section headed exactly `## 외부 검증 (date, 웹)`.
+- Sources are auto-generated captions, so **speech-recognition errors are common** (e.g. "André Capaci" is really "Andrej Karpathy"). When a proper noun looks garbled, verify it via web search, write the corrected form in the page prose, and list the correction in the terminal verification report (§1.5) — no `## 외부 검증` section on the page.
 - Channel attribution: if the channel or author cannot be confirmed, write `(불확인)` or `미상` on the page — never guess.
 - This domain changes monthly. The as-of dating rule in §1 is mandatory, and lint should treat claims older than ~6 months as candidates for re-verification.
 
