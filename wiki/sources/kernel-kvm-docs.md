@@ -42,11 +42,6 @@ tags: [KVM, 리눅스, 공식문서, 가상화]
 - 모순: 직접 모순 없음. 다만 이 문서는 KVM을 타입 1·2 어느 쪽으로도 분류하지 않는다 — 커널 문서에 그 구분 자체가 등장하지 않는다는 점이 [[entities/kvm|KVM]]의 분류 논쟁을 이해하는 단서다.
 - 신규: `/dev/kvm` ioctl 계층 구조가 이 자료로 위키에 처음 들어왔다.
 
-## 외부 검증 (2026-09-22, 웹)
-
-- **이 문서에는 하이퍼바이저 "타입" 개념이 없다.** [[sources/aws-what-is-virtualization|#35 AWS 가상화 개요]]·[[sources/oracle-virtualization-explained|#36 오라클 가상화 해설]]이 단정하는 타입 1 분류는 1차 자료에서 확인되지 않는다. 그래서 [[entities/kvm|KVM]]에서는 이를 벤더의 분류로 표시하고 양쪽을 보존했다.
-- 발췌 범위가 앞부분 약 2만 2천 자라, 개별 ioctl 레퍼런스 대부분은 위키에 반영돼 있지 않다.
-
 ## 출처 정보
 
 - raw: raw/kernel-kvm-docs.md

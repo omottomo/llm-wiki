@@ -2,9 +2,9 @@
 title: 온디바이스 AI
 type: concept
 created: 2026-06-23
-updated: 2026-08-04
-sources: [youtube-rEamRUk7-pg]
-tags: [온디바이스AI, Gemma, 로컬모델, 비용절감]
+updated: 2026-12-07
+sources: [youtube-rEamRUk7-pg, youtube-fWb6j9N6Q6Q]
+tags: [온디바이스AI, Gemma, 로컬모델, 비용절감, 오픈웨이트]
 ---
 
 # 온디바이스 AI
@@ -44,6 +44,14 @@ tags: [온디바이스AI, Gemma, 로컬모델, 비용절감]
 
 4B보다 높은 모델은 사실상 온디바이스에 넣을 수 없으므로, 현재 멀티모달은 아직 부족하다는 결론이다 (→ [[sources/youtube-rEamRUk7-pg|#12 Gemma 4 온디바이스]]).
 
+## 휴대폰과 데이터센터 사이 — 개인 PC
+
+휴대폰이 가장 작은 극단이라면, 그 위에는 그래픽카드 한 장짜리 개인 PC가 있다. 기기 안에서 돌리려면 먼저 가중치를 내려받을 수 있어야 한다. 그래서 이 영역은 [[concepts/open-weight-models|오픈 웨이트 모델]]과 바로 이어진다.
+
+2026-12 기준 한 오픈 모델 순위 영상은 VRAM 24GB 카드 한 장을 기준으로 추천을 따로 낸다 (→ [[sources/youtube-fWb6j9N6Q6Q|#62 분야별 오픈모델 1위]]). 수백억 파라미터 모델도 **4비트 양자화**(숫자 정밀도를 낮춰 파일을 줄이는 것)로 줄이고, 넘치는 부분을 PC 메모리나 SSD에 두면 돌아간다는 것이다.
+
+> 반대로 상위권 모델 중에는 파일만 테라바이트급이라 데이터센터 장비가 필요한 것도 있다 (→ [[sources/youtube-fWb6j9N6Q6Q|#62 분야별 오픈모델 1위]]). 가중치가 공개됐다고 모두 내 기기에서 돌릴 수 있는 것은 아니다.
+
 ## 전망
 
 발표자는 Gemma 3에서 4로 오면서 성능 발전 폭이 매우 컸던 점을 짚는다. **Gemma 5**가 나오면 텍스트 입력 인지와 멀티모달 기능이 크게 향상될 것으로 본다. 한두 세대만 지나면 온디바이스 AI 활용이 크게 인기를 끌 것이라는 전망이다. API 비용을 안 내도 되기 때문이다 (→ [[sources/youtube-rEamRUk7-pg|#12 Gemma 4 온디바이스]]). 앱 개발자에게는 백업이나 웹액 정도로라도 Gemma 4를 한번 써 보길 권한다 (→ [[sources/youtube-rEamRUk7-pg|#12 Gemma 4 온디바이스]]).
@@ -52,3 +60,4 @@ tags: [온디바이스AI, Gemma, 로컬모델, 비용절감]
 
 - [[entities/google-gemma|구글 Gemma]] — 이 페이지가 다루는 핵심 엔티티(온디바이스 모델군)
 - [[concepts/llm-basics|LLM 기초]] — 모델 파라미터·컨텍스트 윈도우 등 기초 개념
+- [[concepts/open-weight-models|오픈 웨이트 모델]] — 내려받아 돌릴 모델을 라이선스와 VRAM으로 고르는 법

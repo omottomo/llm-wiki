@@ -42,11 +42,6 @@ tags: [하네스엔지니어링, 루프, 그래프엔지니어링, 진화서사,
 - 모순: [[concepts/loop-engineering|루프 엔지니어링]]은 (→ [[sources/youtube-z-3BRkxQ5GM|#25 루프 엔지니어링]]) 기준으로 "사람의 n번째 개선 프롬프트 자동화"로 정의돼 있다. 이 자료는 "에이전트끼리의 행동 프로토콜 자율화"로 정의하고 **휴먼 인 더 루프는 빼고** 말한다. 정의의 강조점이 다르므로 양쪽을 병기했다.
 - 강화: [[concepts/harness-engineering|하네스 엔지니어링]]의 긴장②(쌓아라 vs 빼라)를 하네스 무용론 논의가 보강한다. [[concepts/context-engineering|컨텍스트 엔지니어링]]의 등장 배경과 관리 4스타일, [[concepts/verification-automation|검증 자동화]]의 필요성, [[concepts/skills|스킬]]의 평가 문제, [[concepts/developer-role-change|개발자 역할의 변화]]의 코드 미열람, [[concepts/dynamic-workflow|다이나믹 워크플로우]]의 적합 태스크와 토큰 비용을 각각 강화한다.
 
-## 외부 검증 (2026-08-09, 웹)
-
-- **제목·채널** — 유튜브 oEmbed로 확인했다. 제목은 「하네스/루프/그래프 엔지니어링, 순서대로 이해하기 [with Noto]」, 채널은 `sudoremove`다. 게스트는 자막상 "노토 선생님"으로 불린다.
-- **미확인** — 노암 브라운의 하네스 발언이 실린 팟캐스트 회차, 헤르메스 제작 주체, LangChain 글의 정확한 제목("아트 오브 …"로만 언급됨)은 자막만으로 특정할 수 없어 확인하지 않았다.
-
 ## 출처 정보
 
 - raw: raw/youtube-lokHQ8_b5Rk.md

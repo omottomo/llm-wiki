@@ -2,8 +2,8 @@
 title: MCP (모델 컨텍스트 프로토콜)
 type: concept
 created: 2026-06-23
-updated: 2026-08-04
-sources: [youtube-BssPGKsP60s, youtube-DCsv0rKKrN4, youtube-6MYZ7fMhKPY]
+updated: 2026-12-07
+sources: [youtube-BssPGKsP60s, youtube-DCsv0rKKrN4, youtube-6MYZ7fMhKPY, youtube-sQzjAfr-Hmk]
 tags: [클로드코드, MCP, 도구연결, 하네스엔지니어링, 토큰관리]
 ---
 # MCP (모델 컨텍스트 프로토콜)
@@ -18,6 +18,10 @@ tags: [클로드코드, MCP, 도구연결, 하네스엔지니어링, 토큰관�
 ## 무엇을 연결하나
 
 MCP는 AI 에이전트가 외부 도구를 쓸 수 있게 연결해 주는 것이다 — 브라우저 자동화, 문서 검색, 디자인 도구 연결, 데이터베이스 접근 등 (→ [[sources/youtube-BssPGKsP60s|#5 조용히 설계한다]]). [[concepts/harness-engineering|하네스 엔지니어링]]의 핵심 구성 요소로, "AI가 쓸 수 있는 도구 목록을 미리 정해 주는 것"으로도 설명된다 (→ [[sources/youtube-DrekqeDlO1w|#14 하네스 문서 100번]] 참조).
+
+바깥 기억을 붙이는 통로로도 쓰인다. 벡터 DB·그래프 DB 같은 외부 저장소를 붙이는 길은 둘이다. 앱이 먼저 검색해 결과를 창에 넣는 파이프라인 방식, 모델이 필요할 때 검색 도구를 직접 부르는 도구 방식이다. MCP로 붙이는 것은 도구 방식에 속한다 (→ [[sources/youtube-sQzjAfr-Hmk|#68 그래프 RAG와 온톨로지]]).
+
+> 도구 방식은 모델이 여러 번 검색하며 연결을 따라갈 수 있는 대신 느려진다. 영상 자체 실험에서 이 조건은 15번 모두 맞혔지만, 대화가 평균 3.3턴, 응답이 평균 12.1초로 한 번에 답한 조건(약 7초)보다 길었다 (→ [[sources/youtube-sQzjAfr-Hmk|#68 그래프 RAG와 온톨로지]]).
 
 ## 하네스에서의 위치
 - 하네스 = [[concepts/context-engineering|컨텍스트 엔지니어링]] + MCP 서버 설정 + [[concepts/skills|스킬]] + 에이전트 설정을 모두 합친 전체 환경 설계다 (→ [[sources/youtube-BssPGKsP60s|#5 조용히 설계한다]]).
@@ -47,4 +51,5 @@ MCP는 AI 에이전트가 외부 도구를 쓸 수 있게 연결해 주는 것�
 - [[concepts/context-engineering|컨텍스트 엔지니어링]] — MCP 토큰 관리가 여기 속한다
 - [[concepts/claude-md|CLAUDE.md]] — 둘 다 사용자가 손댈 수 있는 컨텍스트다. 다만 MCP·스킬 메타데이터는 자동 주입 영역이다
 - [[entities/claude-code|Claude Code]] — MCP를 연결해 쓰는 도구
+- [[concepts/rag|RAG]] — 검색을 도구로 붙일지 파이프라인으로 넣을지의 선택
 - [[concepts/graphql|GraphQL]] — 서버가 스키마를 실시간으로 내주고 클라이언트가 그에 맞춰 호출한다는 결이 닮은 사례

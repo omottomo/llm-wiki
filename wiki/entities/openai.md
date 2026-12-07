@@ -2,8 +2,8 @@
 title: OpenAI
 type: entity
 created: 2026-06-23
-updated: 2026-08-04
-sources: [youtube-f0hcByvsyjU, youtube-gol5jv4wcfs]
+updated: 2026-12-07
+sources: [youtube-f0hcByvsyjU, youtube-gol5jv4wcfs, anthropic-fable-mythos-5-2, artificialanalysis-fable-5-2-vs-gemini-4-carbon, youtube-rCl_DAxP2cI]
 tags: [조직, AI기업, 코덱스]
 ---
 # OpenAI
@@ -21,6 +21,8 @@ tags: [조직, AI기업, 코덱스]
 ## 이 위키에서의 등장
 - [[entities/codex|Codex]]의 제작사로, [[concepts/multi-model-workflow|멀티 모델 워크플로우]](Codex 병행) 논의의 한 축이다 (→ [[sources/youtube-f0hcByvsyjU|#20 코덱스 멀티 모델]]).
 - [[entities/andrej-karpathy|안드레이 카파시]]가 OpenAI 공동창업자였다는 점에서 인물 맥락으로도 연결된다 (→ [[sources/youtube-gol5jv4wcfs|#19 65줄 CLAUDE.md]]).
+- 2026-11 프런티어 모델 비교에서 GPT-6 Astra가 Claude Fable 5.2의 비교 대상으로 나온다. 로보틱스·지식 노동에서 격차가 크다 (→ [[sources/anthropic-fable-mythos-5-2|#57 Fable 5.2 공식 발표]]). 2026-12-01 현재 후속판 GPT-6.2 Astra는 독립 지수 62점으로 상위권이다 (→ [[sources/artificialanalysis-fable-5-2-vs-gemini-4-carbon|#59 AA Fable 대 Gemini 비교]]). 상세는 [[analysis/fable-5-2-vs-frontier-models|Fable 5.2와 경쟁 모델 비교]].
+- 2026-09 공개된 GPT-6 Astra는 한 유튜버의 [[concepts/computer-use|컴퓨터 유즈]] 1회 실측에서 Claude Fable보다 오클릭이 적고 세밀했다. 다만 Astra만 고속 모드로 돌려 시간 비교는 같은 조건이 아니었다 (→ [[sources/youtube-rCl_DAxP2cI|#63 Astra vs Fable 컴퓨터 유즈]]).
 
 ## 함께 읽기
 

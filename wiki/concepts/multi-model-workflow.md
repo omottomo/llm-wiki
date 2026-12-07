@@ -2,8 +2,8 @@
 title: 멀티 모델 워크플로우 (Codex 협업)
 type: concept
 created: 2026-06-23
-updated: 2026-08-03
-sources: [youtube-f0hcByvsyjU, youtube-hXlB1QstQ-Y, youtube-6MYZ7fMhKPY]
+updated: 2026-12-07
+sources: [youtube-f0hcByvsyjU, youtube-hXlB1QstQ-Y, youtube-6MYZ7fMhKPY, anthropic-fable-mythos-5-2, aitimes-217196, youtube-O_hDTzkByG0]
 tags: [멀티모델, 코덱스, 모델조합, 비용절감, 적대적리뷰]
 ---
 
@@ -43,6 +43,14 @@ Claude Code에는 `오퍼스 플랜(Opus Plan)` 모드가 있어 **플래닝은 
 - 진짜 머리를 써야 하는 **설계 단계**는 전체 토큰의 약 **10~20%**에 불과하다. 나머지 **80%**는 함수 작성·테스트·임포트 정리 같은 타이핑이라 Sonnet으로 충분하다 (→ [[sources/youtube-f0hcByvsyjU|#20 코덱스 멀티 모델]]).
 - 비용 비교 — 전부 Opus로 돌리면 자막상 토큰당 약 1.5달러다. 플랜만 Opus, 구현은 Sonnet으로 가면 약 0.48달러로 **거의 1/3 토막**이 난다. 수치는 2026-03 자막상 표기이며 모델 단가는 수시로 바뀐다 (→ [[sources/youtube-f0hcByvsyjU|#20 코덱스 멀티 모델]]). "설계도만 베테랑에게 맡기고 시공은 일반 작업장에 맡기는 것"에 비유된다.
 
+### 모델 사다리 — Anthropic의 공식 라우팅 (2026-11)
+
+같은 분업 논리를 Anthropic이 공식 권고로 냈다. 대부분의 코딩·지식 업무는 [[entities/claude-opus|Claude Opus]] 5.5로 시작한다. 어려우면 [[entities/claude-fable|Claude Fable]] 5.2로 올리고, 가벼우면 Sonnet 5.5·Haiku 5.5로 내린다 (→ [[sources/anthropic-fable-mythos-5-2|#57 Fable 5.2 공식 발표]]). Opus 5.5의 토큰 단가는 Fable 5.2의 절반이다(2026-11 기준) (→ [[sources/aitimes-217196|#58 AI타임스 Fable 5.2]]).
+
+Fable 5.2는 조언자(Advisor)나 지휘자(Orchestrator)로 붙일 수도 있다 (→ [[sources/anthropic-fable-mythos-5-2|#57 Fable 5.2 공식 발표]]). 위의 Opus 플랜·Sonnet 구현 구도를 한 단계 위로 올린 셈이다. 사전 테스터 Datadog도 여러 모델에 작업을 나눠 맡기는 Fable 5.2의 능력을 높이 샀다 (→ [[sources/aitimes-217196|#58 AI타임스 Fable 5.2]]).
+
+> 다만 "비싼 모델 = 비싼 작업"은 아니다. FrontierCode 2.0에서 Fable 5.2 High는 Opus 5.5 Max와 같은 점수를 과제당 절반 비용에 냈다 (→ [[sources/aitimes-217196|#58 AI타임스 Fable 5.2]]). 단가보다 과제당 비용을 보라는 점은 [[concepts/ai-model-benchmarks|AI 모델 벤치마크 읽는 법]]에 정리했다.
+
 ## Codex 적대적 리뷰(Adversarial Review)
 
 가장 강조된 패턴은 **플랜 단계에서의 Codex 적대적 리뷰**다 (→ [[sources/youtube-f0hcByvsyjU|#20 코덱스 멀티 모델]]):
@@ -52,6 +60,12 @@ Claude Code에는 `오퍼스 플랜(Opus Plan)` 모드가 있어 **플래닝은 
 3. 지적 사항을 플랜에 반영한 뒤 구현하고, 끝나면 코덱스 리뷰로 한 번 더 돌린다.
 
 한 사례에서 3라운드를 돌리자 인증 모델 누락, 셸 스크립트 처리 버그 등 14개 문제가 **플랜 단계에서** 잡혔다. 코드 짜기 전에 잡으면 수정 비용이 거의 없으므로 이 순서가 중요하다 (→ [[sources/youtube-f0hcByvsyjU|#20 코덱스 멀티 모델]]). [[concepts/harness-engineering|하네스 엔지니어링]] 영상에서도 "Claude Code와 Codex를 같이 쓰면 검증 작업의 성능이 크게 올라간다"고 보강된다 (→ [[sources/youtube-6MYZ7fMhKPY|#21 바이브에서 에이전틱으로]]).
+
+### 역할 배치 일화 — Codex는 구현보다 검수 쪽
+
+어느 모델에 어떤 칸을 맡기느냐도 결과를 가른다. 한 유튜버는 남는 Codex 사용량을 쓰려고 Claude를 지휘(오케스트레이터), Codex를 구현 담당으로 나눴다. Codex가 검색 기능을 구현했다고 보고하자 Claude는 검증 없이 넘어갔고, 직접 테스트하니 기능이 동작하지 않았다. 작업도 더 느렸다 (→ [[sources/youtube-O_hDTzkByG0|#60 멀티에이전트 쓸모]]).
+
+그 뒤로 그는 Claude가 직접 구현하고 Codex에는 검수를 맡긴다. 위의 "Claude가 만들고 Codex가 리뷰한다" 배치와 같은 결론이다. 다만 한 사람의 단일 사례(화자 일화)라 일반화는 이르다. 지휘와 구현을 나누는 것 자체의 위험은 [[concepts/subagents-agent-teams|서브에이전트 & 에이전트 팀]]의 의존성 기준에서 다룬다.
 
 ## 긴장③: Codex 병행 vs 보리스의 "바닐라 세팅"
 
