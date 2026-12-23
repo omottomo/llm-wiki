@@ -45,10 +45,6 @@ Pro Git 2판에서 브랜치(3.1·3.2·3.6)·리모트(2.5)·스태시(7.3)·리
 - 모순: 2.5절은 `git pull`의 기본 동작을 "fetch 후 merge"로 적고 `pull.rebase`를 false로 두면 "가능하면 fast-forward, 아니면 머지 커밋"이 Git의 기본이라고 설명한다. 그런데 [[sources/gitscm-command-manpages|#49 git 매뉴얼 11편]]의 현행 `git-pull` 매뉴얼은 `--ff-only`가 기본이며 갈라졌으면 실패한다고 적는다. 둘 다 공식 문서이므로 **시점 차이**로 보고 양쪽을 보존했다 — 현행 동작은 매뉴얼 쪽이다 (2026-09 기준).
 - 신규: [[concepts/git-branch-integration|브랜치 합치기]]·[[concepts/git-remote-sync|원격 저장소 동기화]]·[[concepts/git-undo|되돌리기]] 개념 페이지와 [[analysis/merge-vs-rebase|merge vs rebase]] 분석 페이지 신설.
 
-## 외부 검증 (2026-09-22, 웹)
-
-- **"Git의 기본 브랜치 이름은 master다"(3.1)는 지금도 반만 맞다.** Git 2.28(2020-07)이 `init.defaultBranch` 설정을 도입해 새 저장소의 첫 브랜치 이름을 바꿀 수 있게 했고, 설정을 비워 두면 하위 호환을 위해 여전히 master가 된다 — https://changelog.com/news/git-228-brings-initdefaultbranch-1O3p . 위키 본문에는 이 절의 다른 사실(브랜치는 커밋을 가리키는 포인터)만 옮기고 기본 이름은 인용하지 않았다.
-
 ## 출처 정보
 
 - raw: raw/gitbook-branching-and-internals.md

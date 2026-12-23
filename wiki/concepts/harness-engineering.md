@@ -181,15 +181,6 @@ Langchain(랭체인)도 [[entities/anthropic|Anthropic]]·OpenAI와 같은 문�
 - **하네스 = 미래의 서비스 템플릿** — 기술 스택을 "개발자 경험이 좋은 프레임워크"가 아니라 "좋은 하네스가 갖춰진 프레임워크"로 고르게 될 수 있다 (→ [[sources/youtube-DrekqeDlO1w|#14 하네스 문서 100번]]).
 - **조종하는 쪽으로 이동** — "인간은 조종한다, 에이전트는 실행한다(Humans steer, agents execute)"에서 '조종'이 곧 하네스다 (→ [[sources/youtube-6gvnDSAcZww|#11 프롬프트는 끝났다]]). 이 변화로 개발자의 역할은 축소가 아니라 "공을 차는 선수에서 전술을 짜는 감독으로" 상향 이동한다 (→ [[sources/youtube-6gvnDSAcZww|#11 프롬프트는 끝났다]]·[[sources/youtube-DrekqeDlO1w|#14 하네스 문서 100번]]).
 
-## 외부 검증 (2026-06-23, 웹)
-
-핵심 일화·수치를 웹으로 교차 확인했다. 모두 **확인**됐고 일부는 정정이 필요했다.
-
-- **`$9` vs `$200`** — [[entities/anthropic|Anthropic]]의 실제 사례다. 동일 모델(Opus 4.5), 동일 과제("게임 에디터")였다. 단일 에이전트는 약 20분·`$9`로 프로토타입에 그쳤다. 풀 하네스(Planner+Generator+Evaluator 3-에이전트, Playwright MCP 평가)는 약 6시간·`$200`으로 완성됐다 (→ https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents ).
-- **OpenAI 코드 0줄** — Harness 팀이 5개월간 사람이 코드를 직접 안 쓰고 ≈100만 줄·PR ≈1,500개를 머지했다. "하루 3.5개"는 **엔지니어 1인당 하루 PR 수**이며 당시 팀은 3명이었다 (→ https://openai.com/index/harness-engineering/ ).
-- **LangChain 30위→5위** — 벤치마크는 **Terminal-Bench 2.0**이다. 모델을 고정하고 하네스만 개선해 52.8%→66.5%로 약 25단계 상승했다 (→ https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering ).
-- **용어 기원 정정** — '하네스' 개념은 [[entities/mitchell-hashimoto|미첼 하시모토]]가 대중화했다. 다만 'harness engineering'이라는 명칭은 OpenAI 측 정리에서 굳어졌다. 마틴 파울러가 'guides-and-sensors' 분류를 더했다(자세한 내용은 해당 엔티티 페이지).
-
 ## 함께 읽기
 
 - [[concepts/graph-engineering|그래프 엔지니어링]] — 루프 다음에 붙은 다섯 번째 이름, 방향은 반대

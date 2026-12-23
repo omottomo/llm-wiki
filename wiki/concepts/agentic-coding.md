@@ -2,8 +2,8 @@
 title: 에이전틱 코딩 / 바이브 코딩
 type: concept
 created: 2026-06-23
-updated: 2026-08-03
-sources: [youtube-6MYZ7fMhKPY, youtube-uk4a5oER0SQ]
+updated: 2026-12-07
+sources: [youtube-6MYZ7fMhKPY, youtube-uk4a5oER0SQ, youtube-7W0ec_bzDy0, youtube-bjM4BaHZlk0]
 tags: [에이전틱코딩, 바이브코딩, 진화서사, 개발방법론]
 ---
 
@@ -26,6 +26,8 @@ tags: [에이전틱코딩, 바이브코딩, 진화서사, 개발방법론]
 - **에이전틱 코딩 / 에이전틱 엔지니어링**: 천장을 올리는 흐름. AI가 실행하고 인간이 설계·검증·책임지는 규율 있는 협업 방식 (→ [[sources/youtube-6MYZ7fMhKPY|#21 바이브에서 에이전틱으로]]).
 
 카파시의 큰 그림으로는 소프트웨어 1.0(직접 코드 작성) → 2.0(데이터로 AI 학습) → 3.0(프롬프트가 곧 프로그래밍)으로 진화했다 (→ [[sources/youtube-6MYZ7fMhKPY|#21 바이브에서 에이전틱으로]]). 이제 코드를 만드는 것 자체는 어렵지 않고, 진짜 문제는 "그 코드가 쓸 만한지 누가 판단·검증하는가"다 (→ [[sources/youtube-6MYZ7fMhKPY|#21 바이브에서 에이전틱으로]]).
+
+여기서 **모델**과 **에이전트**를 구분해 두면 편하다. 모델은 글을 넣으면 다음 말을 내놓는 상자이고, 도구를 쥐고 파일을 열고 명령을 실행하며 일을 이어 가는 전체 시스템이 에이전트다 (→ [[sources/youtube-bjM4BaHZlk0|#66 AI 원리 4가지]]).
 
 ## 에이전틱 엔지니어링 vs 하네스 엔지니어링 (말과 마구)
 
@@ -52,6 +54,10 @@ tags: [에이전틱코딩, 바이브코딩, 진화서사, 개발방법론]
 
 [[concepts/developer-role-change|개발자 역할의 변화]]에서 "이해 없는 바이브 코딩은 위험하다"는 경고와 맞닿는 대목이다 (→ [[sources/youtube-uk4a5oER0SQ|#15 개발을 떠나는 이유]]).
 
+### 복잡성을 덜어내는 판단
+
+사람 몫이 무엇인지를 더 좁혀 말하는 자료도 있다. Michael Lynch는 AI가 아직 좋은 시니어 개발자보다 **복잡성을 제한하는 판단**에 약하다고 본다. 요구가 과해도 AI는 그대로 만들지만, 시니어는 "1판은 더 단순하게 갈 수 없나"를 묻는다는 것이다 (→ [[sources/youtube-7W0ec_bzDy0|#64 설계 문서 논쟁]]). 그래서 AI 프로토타입이 있어도 [[concepts/design-document|설계 문서]]로 하는 설계 리뷰는 남는다고 한다.
+
 ## 연도별 큰 그림
 
 - **2025년**: 에이전트의 해. [[entities/claude-code|Claude Code]]·[[entities/cursor|Cursor]]·[[entities/codex|Codex]] 등장으로 에이전트가 코드를 쓸 수 있음이 증명됨.
@@ -63,3 +69,4 @@ tags: [에이전틱코딩, 바이브코딩, 진화서사, 개발방법론]
 - [[concepts/harness-engineering|하네스 엔지니어링]] — 에이전틱 코딩과 짝을 이루는 마구 제작 기술
 - [[concepts/loop-engineering|루프 엔지니어링]] — 반복 개입까지 줄이는 다음 단계
 - [[concepts/developer-role-change|개발자 역할의 변화]] — 이해·판단이 핵심으로 남는 역할 변화
+- [[concepts/design-document|설계 문서]] — 코드 전에 사람이 설계 판단을 내리고 검토하는 도구

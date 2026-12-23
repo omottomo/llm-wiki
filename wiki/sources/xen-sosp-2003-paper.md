@@ -44,12 +44,6 @@ tags: [Xen, 반가상화, 하이퍼바이저, 가상화]
 - 모순: 직접 모순 없음. 다만 [[sources/wikipedia-virtualization-foundations|#40 위키백과 가상화 기초]]가 요약한 반가상화 설명보다 이쪽이 원문이므로, 둘이 어긋날 때는 이 논문을 따랐다.
 - 신규: [[entities/xen|Xen]] 엔티티 페이지의 뼈대가 이 자료로 생겼다.
 
-## 외부 검증 (2026-09-22, 웹)
-
-- **합자 손실로 인한 오탈자가 남아 있다.** PDF 텍스트 추출 과정에서 `fi`·`ffi` 같은 합자가 빠져 `sacricing`(sacrificing), `efcient`(efficient), `congurations`(configurations)처럼 보이는 단어가 있다. 저자명 `Andrew Wareld`도 Warfield가 맞다. 위키에는 원문을 옮길 때 이 손실을 복원해 적었다.
-- **"게스트 OS를 ring 1로"라는 서술은 원문에서 직접 확인했다.** [[sources/wikipedia-virtualization-foundations|#40 위키백과 가상화 기초]]도 같은 내용을 32비트 x86 한정으로 적어 두 자료가 일치한다.
-- 수집 범위는 앞 6쪽이라, 뒤쪽 성능 평가 수치(벤치마크 표)는 이 위키에 실려 있지 않다.
-
 ## 출처 정보
 
 - raw: raw/xen-sosp-2003-paper.md

@@ -2,8 +2,8 @@
 title: 개발자 역할의 변화
 type: concept
 created: 2026-06-23
-updated: 2026-08-09
-sources: [youtube-uk4a5oER0SQ, youtube-oIAUbqpQ0lY, youtube-6gvnDSAcZww, youtube-DrekqeDlO1w, youtube-BssPGKsP60s, youtube-6cr4PeilKJk, youtube-JzB_GI7SS6g, youtube-lokHQ8_b5Rk]
+updated: 2026-12-07
+sources: [youtube-uk4a5oER0SQ, youtube-oIAUbqpQ0lY, youtube-6gvnDSAcZww, youtube-DrekqeDlO1w, youtube-BssPGKsP60s, youtube-6cr4PeilKJk, youtube-JzB_GI7SS6g, youtube-lokHQ8_b5Rk, youtube-q60uZq14aoo, youtube-bjM4BaHZlk0]
 tags: [개발자, 개발자역할변화, 일자리, 상향이동, 이해]
 ---
 
@@ -42,7 +42,7 @@ AI 시대에 개발자의 역할은 **축소되는 게 아니라 상향 이동(u
 
 비유는 하나 더 붙는다. 어셈블리를 안 보고 C 코드만 보고 이야기한다고 했을 때 "그게 어떻게 도는지 알아야지"라는 반발이 나왔던 것과 같은 이치라는 것이다. 이제 자연어가 그 자리를 대체하고 코드가 한 층 아래로 내려간다는 관점이다 (→ [[sources/youtube-lokHQ8_b5Rk|#30 하네스·루프·그래프 순서대로]]).
 
-> 여기에는 분명한 단서가 붙는다. **코드를 안 봐도 문제는 안 생기지만 리뷰까지 끊으면 문제가 생긴다.** 프로젝트가 커질수록 컨텍스트 관리에 불리해지고, 에이전트가 예전만 못하다 싶으면 십중팔구 코드가 꼬여 있다는 것이다. 급하거나 심각한 문제가 있을 때 코드를 봐 줘야 하는 순간은 여전히 온다 (→ [[sources/youtube-lokHQ8_b5Rk|#30 하네스·루프·그래프 순서대로]]).
+> 여기에는 분명한 단서가 붙는다. **코드를 안 봐도 문제는 안 생기지만 리뷰까지 끊으면 문제가 생긴다**. 프로젝트가 커질수록 컨텍스트 관리에 불리해지고, 에이전트가 예전만 못하다 싶으면 십중팔구 코드가 꼬여 있다는 것이다. 급하거나 심각한 문제가 있을 때 코드를 봐 줘야 하는 순간은 여전히 온다 (→ [[sources/youtube-lokHQ8_b5Rk|#30 하네스·루프·그래프 순서대로]]).
 
 ## 일자리 충격과 "변형" 서사
 
@@ -57,6 +57,10 @@ AI 시대에 개발자의 역할은 **축소되는 게 아니라 상향 이동(u
 3. 인도·필리핀 등으로의 아웃소싱
 
 정리하면 AI가 주니어 일자리를 제거하고, 아웃소싱이 남은 일자리를 해외로 옮긴다.
+
+개발 밖에서도 같은 흐름이 보인다. Klarna는 2024-02 AI 어시스턴트가 고객 상담 채팅의 3분의 2, 상담원 700명분을 맡는다고 발표했다 (→ [[sources/youtube-bjM4BaHZlk0|#66 AI 원리 4가지]]).
+
+> 같은 영상은 "PwC가 신입을 30% 감축했다"고도 말한다. 독립 보도로는 미국 법인이 3년에 걸쳐 신입 채용 목표를 약 3분의 1 줄이는 계획(유출 문서 기준)이라, 이미 감축을 마친 것처럼 말한 부분은 과장이다 (→ [[sources/youtube-bjM4BaHZlk0|#66 AI 원리 4가지]]).
 
 ### 자동화는 직업을 없애기보다 변형시켜 왔다
 
@@ -90,9 +94,12 @@ AI 활용은 이제 가산점이 아니라 기본 전제다. 합격을 가르는
 
 AI를 효과적으로 쓰려면 자기 분야의 전문성이 더욱 중요해진다. AI는 도구일 뿐이고 판단과 책임은 사람의 몫이기 때문이다 (→ [[sources/youtube-6gvnDSAcZww|#11 프롬프트는 끝났다]]). 앞으로 살아남는 개발자는 기술·사고력·AI 활용 역량을 동시에 갖춘 사람이다 (→ [[sources/youtube-uk4a5oER0SQ|#15 개발을 떠나는 이유]]).
 
+현장에서는 비개발자가 직접 도구를 만드는 장면이 늘고 있다. 한 회사에서는 HR 담당자가 [[entities/claude-code|Claude Code]]로 면접 일정 도구를 만들어 하루 1시간 넘던 조율을 5분 안쪽으로 줄였다. 이런 확산을 조직 차원에서 어떻게 이끄는지는 [[concepts/ai-transformation|AX]]에서 다룬다 (→ [[sources/youtube-q60uZq14aoo|#69 AI 도입 조직의 문제]]).
+
 ## 함께 읽기
 
 - [[concepts/harness-engineering|하네스 엔지니어링]] — 역할 상향 이동의 무대가 되는 환경 설계
 - [[concepts/agentic-coding|에이전틱 코딩]] — "이해는 아웃소싱 불가"와 바이브 코딩의 한계
 - [[entities/andrej-karpathy|안드레이 카파시]] — 바이브 코딩을 명명하고 이해를 강조한 인물
 - [[sources/youtube-JzB_GI7SS6g|#9 에이전트 10가지 팁]] — 역할 변화 시대 주니어 개발자를 위한 실전 팁
+- [[concepts/ai-transformation|AX]] — 같은 변화를 조직이 어떻게 받아들이는지

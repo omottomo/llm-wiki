@@ -2,8 +2,8 @@
 title: 스킬 (Skills)
 type: concept
 created: 2026-06-23
-updated: 2026-08-09
-sources: [youtube-jae2bVCCokc, youtube-UClLUoGaCxU, youtube-hXlB1QstQ-Y, youtube-DCsv0rKKrN4, youtube-lokHQ8_b5Rk]
+updated: 2026-12-07
+sources: [youtube-jae2bVCCokc, youtube-UClLUoGaCxU, youtube-hXlB1QstQ-Y, youtube-DCsv0rKKrN4, youtube-lokHQ8_b5Rk, youtube-q60uZq14aoo]
 tags: [클로드코드, 스킬, 하네스엔지니어링, 컨텍스트엔지니어링]
 ---
 # 스킬 (Skills)
@@ -79,6 +79,15 @@ tags: [클로드코드, 스킬, 하네스엔지니어링, 컨텍스트엔지니�
 - **한 번 만들고 끝이 아니다** — Anthropic 엔지니어들 말로는, 사람들이 프롬프트 하나하나에는 공을 들이면서 그걸 스킬로 만들지는 않는다고 한다. Claude를 1일차에 쓰는 방식과 30일차에 쓰는 방식은 완전히 달라야 한다. 결과물에서 아쉬운 부분이 있으면 "다음부터는 이렇게 해 줘"라고 스킬을 수정해 가는 것이 [[concepts/agentic-coding|에이전틱 코딩]]의 핵심이다 (→ [[sources/youtube-UClLUoGaCxU|#22 필수 스킬 6가지]]).
 - **커스텀 스킬로 워크플로우 자동화** — 한 AI의 플랜을 다른 AI에게 전달해 취합·요약하는 "with multiple AI" 스킬을 예로 들 수 있다. 이런 걸 만들면 검증 과정이 자동화된다 (→ [[sources/youtube-DCsv0rKKrN4|#7 메타 엔지니어 실전편]]).
 
+## 조직의 가드레일로 쓰는 스킬
+
+스킬은 개인 생산성 도구로만 쓰이지 않는다. 조직이 AI 사용을 통제하는 가드레일로도 쓰인다. 사내에 AI가 퍼지면서 정체 모를 도구와 권한 요청이 늘자, 한 회사는 규정 문서 대신 스킬을 전사에 배포했다 (→ [[sources/youtube-q60uZq14aoo|#69 AI 도입 조직의 문제]]).
+
+- **보안 스킬** — 과도한 권한 요청을 막고 "정말 필요한가, 왜 필요한가"를 되묻게 한다.
+- **Productify** — 만들 수 있는 형태(스크립트, 에이전트, 크롬 확장 등)를 등록해 두고 목적·대상·범위를 계속 묻는다. 그 답을 바탕으로 웹 호스팅 대신 가능한 가장 작은 제품을 권한다. GitHub에 공개된 스킬이다.
+
+쉽게 말하면 AI가 부추긴 과잉 요구를, AI가 되묻는 절차로 거르는 셈이다. 이런 조직 차원의 확산 과정은 [[concepts/ai-transformation|AX]]에서 다룬다.
+
 ## 함께 읽기
 
 - [[concepts/claude-md|CLAUDE.md]] — 무조건 로딩 vs 필요할 때만 로딩의 대비
@@ -86,3 +95,4 @@ tags: [클로드코드, 스킬, 하네스엔지니어링, 컨텍스트엔지니�
 - [[concepts/multi-model-workflow|멀티 모델 워크플로우]] — 커스텀 스킬로 검증을 자동화하는 사례
 - [[concepts/harness-engineering|하네스 엔지니어링]] · [[concepts/verification-automation|검증 자동화]]
 - [[entities/skills-sh|skills.sh]] · [[entities/vercel|Vercel]] — 스킬 마켓플레이스와 그 제공사
+- [[concepts/ai-transformation|AX]] — 스킬을 조직 가드레일로 배포한 사례

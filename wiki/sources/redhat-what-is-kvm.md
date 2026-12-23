@@ -41,11 +41,6 @@ tags: [KVM, 가상화, 하이퍼바이저, 리눅스]
 - 모순: [[entities/kvm|KVM]]의 타입 분류. 이 문서가 타입을 못 박지 않는 반면 [[sources/aws-what-is-virtualization|#35 AWS 가상화 개요]]·[[sources/oracle-virtualization-explained|#36 오라클 가상화 해설]]은 "타입 1"이라고 단정한다. 침묵은 반박이 아니지만, 세 벤더 문서가 같은 질문에 서로 다른 태도를 보이는 것 자체가 기록할 만한 사실이다.
 - 신규: [[entities/kvm|KVM]] 엔티티 페이지가 이 자료로 생겼다.
 
-## 외부 검증 (2026-09-22, 웹)
-
-- "2006년 발표, 이듬해 커널 병합"은 [[sources/oracle-virtualization-explained|#36 오라클 가상화 해설]]의 "2007년부터 커널에 포함"과 일치한다. 서로 다른 벤더가 같은 연도를 말하므로 신뢰하고 실었다.
-- 커널 쪽 1차 자료인 [[sources/kernel-kvm-docs|#42 KVM 커널 문서]]는 API가 리눅스 2.6.22부터 안정화됐다고 적는다. 병합 시점을 직접 말하지는 않지만 2007년이라는 연도와 모순되지 않는다.
-
 ## 출처 정보
 
 - raw: raw/redhat-what-is-kvm.md

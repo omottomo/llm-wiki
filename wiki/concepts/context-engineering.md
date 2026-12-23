@@ -2,8 +2,8 @@
 title: 컨텍스트 엔지니어링
 type: concept
 created: 2026-06-23
-updated: 2026-08-09
-sources: [youtube-DCsv0rKKrN4, youtube-FBv8hK_DtJ8, youtube-BssPGKsP60s, youtube-6gvnDSAcZww, youtube-lokHQ8_b5Rk]
+updated: 2026-12-07
+sources: [youtube-DCsv0rKKrN4, youtube-FBv8hK_DtJ8, youtube-BssPGKsP60s, youtube-6gvnDSAcZww, youtube-lokHQ8_b5Rk, youtube-iI1k9-VzQMY, youtube-sQzjAfr-Hmk]
 tags: [컨텍스트엔지니어링, 환경설계, 진화서사, 메모리관리]
 ---
 
@@ -65,6 +65,16 @@ tags: [컨텍스트엔지니어링, 환경설계, 진화서사, 메모리관리]
 
 작업하며 배운 패턴·해결책·의사결정 이유를 로컬 마크다운(세컨드 브레인)에 저장해 다시 참조한다. [[entities/claude-code|Claude Code]]의 `/memory` 기능이 이를 자동화한다. 학습 내용을 `memory.md`에 저장하고 매 세션 자동으로 불러온다. 개인 메모리는 `/memory`, 팀 공유 지식은 `CLAUDE.md`로 나누는 것이 권장된다 (→ [[sources/youtube-DCsv0rKKrN4|#7 메타 엔지니어 실전편]]).
 
+### 바깥 문서 찾아 넣기 — RAG
+
+문서가 수천 개면 전부 창에 넣을 수 없다. 넣을 양에 한도가 있고 비용도 는다. 그래서 질문에 맞는 조각만 찾아 붙이는 [[concepts/rag|RAG]]가 쓰인다 (→ [[sources/youtube-iI1k9-VzQMY|#67 임베딩과 RAG]]). "필요한 것만 정확히"를 검색으로 자동화한 셈이다.
+
+기억을 어디에 두느냐로 보면 둘로 갈린다. `CLAUDE.md`·`AGENTS.md` 같은 **메모리 뱅크**는 세션을 열 때 창 안에 실린다. 벡터 DB·그래프 DB는 바깥에 두고 질문이 올 때 찾아 넣는다 (→ [[sources/youtube-sQzjAfr-Hmk|#68 그래프 RAG와 온톨로지]]).
+
+바깥 저장소를 붙이는 길도 둘이다. 앱이 먼저 검색해 창에 넣는 파이프라인 방식, 모델이 필요할 때 검색 도구를 부르는 도구 방식([[concepts/mcp|MCP]] 포함)이다 (→ [[sources/youtube-sQzjAfr-Hmk|#68 그래프 RAG와 온톨로지]]). 고르는 기준은 이렇다. 자료가 작으면 메모리 뱅크, 단건 검색이면 벡터, 여러 단계 연결이면 [[concepts/graph-rag|그래프 RAG]]다 (→ [[sources/youtube-sQzjAfr-Hmk|#68 그래프 RAG와 온톨로지]]).
+
+[[entities/claude-code|Claude Code]]는 데이터를 미리 색인해 두지 않는다. Anthropic 설명으로는 glob·grep 같은 도구로 필요할 때 파일을 찾아 읽는다 (→ [[sources/youtube-sQzjAfr-Hmk|#68 그래프 RAG와 온톨로지]]).
+
 ### 컨텍스트 윈도우 위생
 
 200K 토큰은 생각보다 금방 찬다. 가장 실용적인 규칙은 "한 세션에서 한 피처, 한 작업만" 하고 끝나면 `/clear`로 새 세션을 여는 것이다. "신선한 컨텍스트가 부풀려진 컨텍스트보다 낫다"는 말이 여기서 나온다.
@@ -86,3 +96,4 @@ tags: [컨텍스트엔지니어링, 환경설계, 진화서사, 메모리관리]
 - [[concepts/dynamic-workflow|다이나믹 워크플로우]] — 서브에이전트로 컨텍스트를 격리·효율화
 - [[concepts/harness-engineering|하네스 엔지니어링]] — 컨텍스트가 흡수되는 상위 단계
 - [[concepts/prompt-engineering|프롬프트 엔지니어링]] — 앞 단계, 그리고 그 천장
+- [[concepts/rag|RAG]] — 바깥 문서에서 필요한 조각만 찾아 창에 넣는 기법

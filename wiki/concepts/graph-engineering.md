@@ -2,8 +2,8 @@
 title: 그래프 엔지니어링
 type: concept
 created: 2026-08-09
-updated: 2026-08-09
-sources: [youtube-lokHQ8_b5Rk, youtube-SBLDc4R1d_E]
+updated: 2026-12-07
+sources: [youtube-lokHQ8_b5Rk, youtube-SBLDc4R1d_E, youtube-sQzjAfr-Hmk]
 aliases: [graph engineering]
 tags: [그래프엔지니어링, 루프, 진화서사, 결정론, 핵심개념]
 ---
@@ -19,6 +19,8 @@ tags: [그래프엔지니어링, 루프, 진화서사, 결정론, 핵심개념]
 - 앞 단계의 상위 호환이라는 평가와, 자율성을 되감는 반작용이라는 평가가 정면으로 갈린다.
 
 ## 왜 이런 말이 나왔나
+
+> 이름이 비슷한 [[concepts/graph-rag|그래프 RAG]]는 다른 개념이다. 그쪽은 지식(데이터) 사이의 관계를 그래프로 저장해 검색하는 기법이고, 이 페이지는 에이전트의 작업 흐름을 그래프로 설계하는 이야기다 (→ [[sources/youtube-sQzjAfr-Hmk|#68 그래프 RAG와 온톨로지]]).
 
 루프까지 오면 에이전트가 알아서 일을 나누고 알아서 돈다. 그런데 알아서 도는 만큼 정확하지 않다. 검증 에이전트를 언제 불러야 하는지 같은 것을 맡겨 두면 원하는 대로 흘러가지 않을 수 있다. 그래서 그 부분만 다시 결정적으로 못박자는 이야기가 나왔다 (→ [[sources/youtube-lokHQ8_b5Rk|#30 하네스·루프·그래프 순서대로]]).
 
@@ -142,3 +144,4 @@ tags: [그래프엔지니어링, 루프, 진화서사, 결정론, 핵심개념]
 - [[concepts/dynamic-workflow|다이나믹 워크플로우]] — 이미 쓰고 있던 그래프의 실물
 - [[concepts/verification-automation|검증 자동화]] — 생성자–평가자 패턴과 검증 노드
 - [[analysis/ai-coding-evolution|AI 코딩 패러다임의 진화]] — 네 단계 서사에서 그래프가 어디에 놓이는지
+- [[concepts/graph-rag|그래프 RAG]] — 이름만 비슷한 별개 개념. 지식을 그래프로 저장해 검색한다

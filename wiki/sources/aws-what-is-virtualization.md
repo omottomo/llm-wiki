@@ -40,11 +40,6 @@ AWS의 입문용 개념 해설 페이지다. [[concepts/virtualization|가상화
 - 모순: [[entities/kvm|KVM]]의 하이퍼바이저 타입. 이 자료는 "타입 1"이라고 못 박지만 [[sources/redhat-what-is-kvm|#37 레드햇 KVM]]은 "리눅스가 하이퍼바이저로 동작한다"고만 쓰고 타입을 말하지 않는다. [[sources/wikipedia-virtualization-foundations|#40 위키백과 가상화 기초]]는 아예 "두 타입의 구분이 늘 명확하지는 않다"며 KVM을 그 사례로 든다. 양쪽을 모두 [[entities/kvm|KVM]]에 보존하고 모순으로 표시했다.
 - 신규: [[concepts/virtualization|가상화]]·[[concepts/hypervisor|하이퍼바이저]] 개념 페이지가 이 묶음으로 생겼다.
 
-## 외부 검증 (2026-09-22, 웹)
-
-- 수집된 본문 가운데 "What is virtualization?" 제목의 한 절이 "KVM을 제대로 이해하려면 먼저…"로 시작한다. AWS의 KVM 해설 문단이 추출 과정에서 섞여 들어온 것으로 보이며, 문제의 "KVM은 타입 1" 문장도 이 블록 안에 있다. 인용할 때 이 점을 함께 밝힌다.
-- KVM의 타입 분류는 업계에서도 갈리는 사안임을 웹에서 재확인했다. 한쪽으로 정리하지 않고 양쪽을 보존하는 쪽을 택한 근거다.
-
 ## 출처 정보
 
 - raw: raw/aws-what-is-virtualization.md

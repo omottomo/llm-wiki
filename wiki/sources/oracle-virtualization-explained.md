@@ -41,11 +41,6 @@ tags: [가상화, 하이퍼바이저, 클라우드, 마이크로VM]
 - 모순: [[entities/kvm|KVM]]의 타입 분류. 이 문서는 [[sources/aws-what-is-virtualization|#35 AWS 가상화 개요]]와 같은 편에 서서 "타입 1"이라고 단정하지만, [[sources/wikipedia-virtualization-foundations|#40 위키백과 가상화 기초]]는 구분 자체가 흐릿하다고 본다.
 - 신규: [[concepts/virtualization|가상화]]의 "운영상 과제"와 "앞으로" 두 절이 이 자료로 생겼다.
 
-## 외부 검증 (2026-09-22, 웹)
-
-- 커널 병합 시점을 "2007년"으로 적은 것은 [[sources/redhat-what-is-kvm|#37 레드햇 KVM]]의 "2006년 발표, 이듬해 커널 병합"과 맞아떨어진다. 두 벤더가 독립적으로 같은 연도를 말하므로 [[entities/kvm|KVM]] 연혁에 그대로 실었다.
-- 마이크로VM의 "밀리초 부팅"은 벤더 마케팅 문구일 수 있어, 1차 자료인 [[sources/virtio-and-firecracker-docs|#43 virtio·파이어크래커]]의 생성률 수치로 교차 확인한 뒤에야 위키에 실었다.
-
 ## 출처 정보
 
 - raw: raw/oracle-virtualization-explained.md

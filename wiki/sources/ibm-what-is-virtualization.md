@@ -33,7 +33,7 @@ IBM Think의 개념 해설 문서다. [[concepts/virtualization|가상화]]의 �
 - **GPU 가상화 두 방식** — 패스스루 GPU는 GPU 전체를 게스트 OS 하나에 통째로 주고, 공유 vGPU는 물리 GPU 코어를 여러 가상 GPU로 나눈다.
 - **리눅스 가상화.** 리눅스는 자체 하이퍼바이저인 KVM을 포함하며, Intel과 AMD의 가상화 프로세서 확장을 지원해 리눅스 호스트 안에서 x86 기반 VM을 만든다.
 - **타입 2의 대가를 명시한다.** 타입 2는 하드웨어 자원에 접근·조율하려면 호스트 OS를 거쳐야 하므로 성능 오버헤드를 진다.
-- **미확인 주장.** CP-67이 "최초의 다중 사용자 시분할 운영체제 중 하나인 Unix에 영향을 줬다"고 적는다. 아래 외부 검증 절에서 다룬다.
+- **미확인 주장.** CP-67이 "최초의 다중 사용자 시분할 운영체제 중 하나인 Unix에 영향을 줬다"고 적는다. [[sources/wikipedia-virtualization-foundations|#40 위키백과 가상화 기초]]의 CP/CMS 계보도에는 Unix로 이어지는 선이 없어, 이 위키에는 싣지 않았다.
 
 ## 기존 위키와의 연결
 
@@ -42,11 +42,6 @@ IBM Think의 개념 해설 문서다. [[concepts/virtualization|가상화]]의 �
 - 강화: [[concepts/virtualization-internals|가상화 작동 원리]]의 하드웨어 보조 절. CPU 가상화가 소프트웨어에서 시작해 프로세서 확장으로 옮겨 갔다는 큰 줄기를 확인해 준다.
 - 모순: [[sources/geeksforgeeks-virtualization-types|#38 GfG 가상화 유형]]의 "가상화 이전에는 OS 하나" 서술과 충돌한다. 이 문서의 1964년 연대기가 그 주장을 반박한다.
 - 신규: 시장 규모 수치와 GPU 가상화 두 방식이 이 자료로 들어왔다.
-
-## 외부 검증 (2026-09-22, 웹)
-
-- **"CP-67이 Unix에 영향을 줬다"는 이 위키에 싣지 않았다.** [[sources/wikipedia-virtualization-foundations|#40 위키백과 가상화 기초]]의 CP/CMS 계보도는 CTSS와 M44/44X가 CP-40으로 이어지는 흐름을 그릴 뿐, Unix로 가는 화살표는 없다. 벤더 문서 한 곳만의 주장이라 근거가 모자란다고 판단했다.
-- **연대 차이는 모순이 아니라고 봤다.** 이 문서는 1964년을, [[sources/wikipedia-virtualization-foundations|#40 위키백과 가상화 기초]]는 1967년 1월을 말한다. 앞은 프로젝트 착수, 뒤는 생산 사용 개시라서 가리키는 사건이 다르다. [[concepts/virtualization|가상화]]에는 둘을 구분해 적었다.
 
 ## 출처 정보
 

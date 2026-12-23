@@ -2,8 +2,8 @@
 title: CLAUDE.md (컨텍스트 파일)
 type: concept
 created: 2026-06-23
-updated: 2026-08-03
-sources: [youtube-c7_ANA1NiS0, youtube-cZ8_Dkk_Ce0, youtube-gol5jv4wcfs, youtube-FBv8hK_DtJ8, youtube-DCsv0rKKrN4, youtube-hXlB1QstQ-Y, youtube-BssPGKsP60s]
+updated: 2026-12-07
+sources: [youtube-c7_ANA1NiS0, youtube-cZ8_Dkk_Ce0, youtube-gol5jv4wcfs, youtube-FBv8hK_DtJ8, youtube-DCsv0rKKrN4, youtube-hXlB1QstQ-Y, youtube-BssPGKsP60s, youtube-sQzjAfr-Hmk]
 tags: [클로드코드, 컨텍스트엔지니어링, 메모리파일, 하네스엔지니어링]
 ---
 # CLAUDE.md (컨텍스트 파일)
@@ -21,6 +21,12 @@ tags: [클로드코드, 컨텍스트엔지니어링, 메모리파일, 하네스�
 AI에게 같은 프로젝트 사정을 매번 설명하는 건 사람이나 AI나 낭비다. 그래서 나온 게 이 파일이다.
 
 `CLAUDE.md`(Codex 등에서는 `AGENTS.md`)는 Claude Code가 프로젝트에서 지켜야 할 규칙과 맥락을 적어 두는 메모리 파일이다 (→ [[sources/youtube-cZ8_Dkk_Ce0|#8 CLAUDE.md 품질 3배]]). [[concepts/harness-engineering|하네스 엔지니어링]]의 가장 기본이 되는 구성 요소이며 (→ [[sources/youtube-BssPGKsP60s|#5 조용히 설계한다]]), [[concepts/context-engineering|컨텍스트 엔지니어링]]의 첫걸음으로 평가된다 (→ [[sources/youtube-cZ8_Dkk_Ce0|#8 CLAUDE.md 품질 3배]]).
+
+`AGENTS.md`는 여러 코딩 도구가 함께 읽는 같은 성격의 파일이다. 2025년 12월 리눅스 재단 산하 AAIF(Agentic AI Foundation)로 넘어갔다 (→ [[sources/youtube-sQzjAfr-Hmk|#68 그래프 RAG와 온톨로지]]).
+
+에이전트의 기억을 설계하는 쪽에서 보면 이 파일은 **메모리 뱅크**다. 디스크에 있지만 세션을 열 때 컨텍스트 창 안으로 실려, 따로 찾지 않아도 모델이 곧바로 읽는다. 질문이 올 때 바깥에서 찾아오는 벡터 DB·그래프 DB와는 반대편에 있다 (→ [[sources/youtube-sQzjAfr-Hmk|#68 그래프 RAG와 온톨로지]]).
+
+> 그래서 자료가 창에 다 들어갈 만큼 작다면 검색 없이 메모리 뱅크만으로 충분하다. 다만 자료가 커지면 창이 넘친다. 그때부터 [[concepts/rag|RAG]]나 [[concepts/graph-rag|그래프 RAG]]가 대안이 된다 (→ [[sources/youtube-sQzjAfr-Hmk|#68 그래프 RAG와 온톨로지]]).
 
 ## 작동 원리
 
