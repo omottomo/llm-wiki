@@ -2,8 +2,8 @@
 title: 컴퓨터 유즈 (Computer Use)
 type: concept
 created: 2026-12-07
-updated: 2026-12-07
-sources: [youtube-rCl_DAxP2cI, anthropic-fable-mythos-5-2]
+updated: 2026-12-23
+sources: [youtube-rCl_DAxP2cI, anthropic-fable-mythos-5-2, anthropic-claude-opus-sonnet-5-6, openai-community-gpt-6-3-astra, mindstudio-claude-opus-5-6-review]
 aliases: [computer use, Computer Use, 컴퓨터 사용]
 tags: [컴퓨터유즈, AI모델, 벤치마크, 에이전트]
 ---
@@ -65,10 +65,27 @@ GPT-6 Astra가 공개된 직후, 한 유튜버가 [[entities/openai|OpenAI]]의 
 
 어느 쪽도 지우지 않는다. 벤치마크는 측정 주체가 한쪽 제작사다. 실측은 과제당 한 번뿐이며 그림 그리기라는 특수한 정밀 과제가 결과를 크게 좌우했다. 한마디로 **자기 작업으로 직접 시험해 보라**는 화자의 결론이 가장 안전하다.
 
+## 2026-12 신모델 — 비전·공간 감각이 조작으로 이어진다
+
+Anthropic은 Opus 5.6의 비전·공간 감각 향상이 컴퓨터 조작에도 그대로 적용된다고 본다. 코드가 아니라 마우스·키보드만 쓰는 시연 둘을 냈다 (→ [[sources/anthropic-claude-opus-sonnet-5-6|#72 Opus·Sonnet 5.6 공식 발표]]).
+
+| 과제 (Anthropic 자체 시험) | Opus 5.5 | Opus 5.6 |
+|---|---|---|
+| 완성 그림 없이 직소 퍼즐 맞추기 (5회) | 0회 완료 | 5회 모두 13~17분 |
+| Blender에서 금문교 새벽~밤 장면 만들기 | 비교 영상만 공개 | 비교 영상만 공개 |
+
+(→ [[sources/anthropic-claude-opus-sonnet-5-6|#72 Opus·Sonnet 5.6 공식 발표]])
+
+Sonnet 5.6은 화면에 빨간 펜으로 표시된 슬라이드 수정 1,048건을 모두 반영했다. Sonnet 5.5는 44건을 놓쳤다 (→ [[sources/anthropic-claude-opus-sonnet-5-6|#72 Opus·Sonnet 5.6 공식 발표]]). OpenAI 쪽 GPT-6.3 Astra는 이번에 오디오·영상을 직접 인식하게 됐다 (→ [[sources/openai-community-gpt-6-3-astra|#73 GPT-6.3 Astra 공식 발표]]). 화면의 움직임과 소리를 함께 읽는 방향이다.
+
+> 실사용에서는 속도가 걸린다. 한 사용자의 Blender 과제에서 Opus 5.6은 3D 롤러코스터 장면에 약 45분을 썼다. 화면 조작으로 했는지 코드로 했는지는 밝히지 않았다 (→ [[sources/mindstudio-claude-opus-5-6-review|#75 MindStudio Opus 5.6 실사용]]). 이번 자료들에는 OSWorld 같은 컴퓨터 조작 벤치마크 점수가 없다.
+
 ## 함께 읽기
 
 - [[entities/claude-fable|Claude Fable]] — 실측 비교의 한쪽, 2026-11 최신판은 5.2
 - [[entities/openai|OpenAI]] — GPT-6 Astra 제작사
+- [[entities/gpt-astra|GPT Astra]] — Astra 계보와 6.3의 오디오·영상 인식
+- [[entities/claude-opus|Claude Opus]] — 2026-12 화면 조작 시연의 주인공
 - [[concepts/ai-model-benchmarks|AI 모델 벤치마크 읽는 법]] — 측정 주체·버전·설정이 점수를 흔드는 방식
 - [[analysis/fable-5-2-vs-frontier-models|Fable 5.2와 경쟁 모델 비교]] — OSWorld를 포함한 2026-11 프런티어 모델 표
 - [[entities/pickle-ai|피클]] — 사람 대신 서비스를 다루는 소비자용 에이전트와 플랫폼 차단 사례

@@ -16,6 +16,12 @@
 | VMware, "A Comparison of Software and Hardware Techniques for x86 Virtualization" (Adams & Agesen, ASPLOS 2006) | 논문 | 대기 | 바이너리 변환 대 하드웨어 보조 비교의 1차 자료. 2026-09-22 기준 vmware.com·USENIX 미러 모두 404 — 다른 사본을 찾아야 한다 |
 | docs.typesafe.ai 쿡북·SDK 페이지 (약 60쪽) | 공식 문서 | 대기 | 이번엔 코어 17쪽만 흡수했다. `confidence` 계산·일관성·RAG 패시지 분류 쿡북은 `concepts/jev-primitives` 를 실전 수준으로 늘릴 재료 |
 | git-push 매뉴얼 | 공식 문서 | 대기 | #49 묶음에 빠져서 push 거절의 공식 용어(non-fast-forward)를 쓰지 못했다 |
+| https://deploymentsafety.openai.com/gpt-6-3-astra (GPT-6.3 Astra 시스템 카드) | 공식 문서 | 대기 | SEC-Bench Pro 22.7→29.5%, 오정렬 평가 등 1차 수치. `entities/gpt-astra` 의 '경고를 넘어 계속' 서술을 2차 인용(#77)에서 1차 근거로 올릴 재료 |
+| https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card (Opus·Sonnet 5.6 시스템 카드) | 공식 문서 | 대기 | CB-2 판단 근거, 외부 평가(UK AISI·METR) 요약, RoboDojo 방법론. Opus 5.5 FrontierCode 값(45.5/46.9/47.3) 모순 해소 단서 |
+| https://artificialanalysis.ai/models/gpt-6-3-astra | 리더보드 | 대기 | AA 지수 v5.1 기준 GPT-6.3 Astra·Opus 5.6 원값 확인 — 양사 발표표의 지수 버전 모순(64.0 vs 61) 판정용 |
+| CNBC 2026-12-11 GPT-6.3 Astra 기사, MacRumors 2026-12-21 Opus 5.6 기사, Bloomberg 2026-12-21 | 기사 | 대기 | 2026-12-23 리서치 때 본문만 읽고 raw 로 수집하지 않음. 출시 배경(6.2 혹평·올트먼 사과)과 Opus 5.6 공개 지연 보도 |
+| DataCamp·Aiwiz·Bito·MindStudio(Astra편)의 GPT-6.3 Astra 리뷰 | 아티클 | 대기 | Vals Index 66.91→71.74, LVBench 89.5→90.6%, Bito 장기 코딩 78.7% 등 3자 수치. AA 지수 6.2→6.3 값이 자료마다 다름(62→64 vs 57) |
+| Lenny's Newsletter 클레어 보 Opus 5.6 리뷰, CodeRabbit Opus·Sonnet 5.6 코드 리뷰 테스트, HN 스레드 50995718 | 아티클 | 대기 | #76 이 2차로 정리한 1차 사용기. 오차단·요청하지 않은 변경·비용 논쟁 원문. Reddit 반응도 아직 없음 |
 
 ## 미해결 질문
 

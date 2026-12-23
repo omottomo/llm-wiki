@@ -1,4 +1,5 @@
 aitimes-217196
+anthropic-claude-opus-sonnet-5-6
 anthropic-fable-mythos-5-2
 artificialanalysis-fable-5-2-vs-gemini-4-carbon
 aws-what-is-virtualization
@@ -18,11 +19,16 @@ kakaotech-graphql
 kernel-kvm-docs
 kodekloud-how-git-works
 kubernetes-components
+mindstudio-claude-opus-5-6-review
+openai-community-gpt-6-3-astra
 oracle-virtualization-explained
+projetcelsius-opus-5-6-reviews
 redhat-what-is-kvm
+somethingbig-gpt-6-3-review
 terraform-hcl-syntax
 tistory-inpa-dns-records
 tistory-inpa-git-concept
+toloka-gpt-models-2026
 typesafe-ai-docs
 virtio-and-firecracker-docs
 wikipedia-virtualization-foundations

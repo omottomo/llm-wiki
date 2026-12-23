@@ -2,8 +2,8 @@
 title: "분석 — Fable 5.2와 경쟁 모델 비교 (2026-11)"
 type: analysis
 created: 2026-12-01
-updated: 2026-12-07
-sources: [anthropic-fable-mythos-5-2, aitimes-217196, artificialanalysis-fable-5-2-vs-gemini-4-carbon, youtube-rCl_DAxP2cI]
+updated: 2026-12-23
+sources: [anthropic-fable-mythos-5-2, aitimes-217196, artificialanalysis-fable-5-2-vs-gemini-4-carbon, youtube-rCl_DAxP2cI, toloka-gpt-models-2026, openai-community-gpt-6-3-astra]
 tags: [분석, 페이블, AI모델, 벤치마크, 비용절감]
 ---
 
@@ -31,7 +31,7 @@ tags: [분석, 페이블, AI모델, 벤치마크, 비용절감]
 
 (→ [[sources/anthropic-fable-mythos-5-2|#57 Fable 5.2 공식 발표]]·[[sources/artificialanalysis-fable-5-2-vs-gemini-4-carbon|#59 AA Fable 대 Gemini 비교]])
 
-> 주의: 이 표는 Anthropic이 고른 벤치마크와 Anthropic의 측정이다. Gemini 4 Carbon의 FrontierCode 점수는 Medium 강도로 표기돼 있어 동일 조건이 아니다. GPT-6 Astra 가격은 이 위키가 확인한 자료에 없다.
+> 주의: 이 표는 Anthropic이 고른 벤치마크와 Anthropic의 측정이다. Gemini 4 Carbon의 FrontierCode 점수는 Medium 강도로 표기돼 있어 동일 조건이 아니다. GPT-6 Astra 가격은 이 위키가 확인한 자료에 없다. 2026-12 흡수한 자료로는 출시가가 입력 10달러·출력 50달러다. GPT-6.2 Astra부터 8달러·40달러로 내렸다 (→ [[sources/toloka-gpt-models-2026|#77 Toloka GPT 라인업]]).
 
 > 컴퓨터 사용(OSWorld)은 실사용과 방향이 엇갈린 기록이 있다. 2026-09 한 유튜버의 1회 실측에서는 당시 Fable(5.1 추정)이 GPT-6 Astra보다 오클릭이 잦고 그림도 거칠었다 (→ [[sources/youtube-rCl_DAxP2cI|#63 Astra vs Fable 컴퓨터 유즈]]). 버전과 조건이 달라 직접 비교는 어렵다. 자세한 내용은 [[concepts/computer-use|컴퓨터 유즈]].
 
@@ -54,6 +54,8 @@ tags: [분석, 페이블, AI모델, 벤치마크, 비용절감]
 공식 표에서 GPT-6 Astra는 비교 항목 대부분에서 Fable 5.2보다 낮다. 로보틱스(29.8% 대 64.9%)와 지식 노동(20.8% 대 41.3%) 격차가 특히 크다 (→ [[sources/anthropic-fable-mythos-5-2|#57 Fable 5.2 공식 발표]]).
 
 > 다만 2026-12-01 현재 Artificial Analysis 리더보드에는 후속판 GPT-6.2 Astra가 올라와 있다. Max 62점으로 Fable 5.2 Xhigh·High와 동점이다 (→ [[sources/artificialanalysis-fable-5-2-vs-gemini-4-carbon|#59 AA Fable 대 Gemini 비교]]). 출시 기사의 "1~3위 독식"은 한 달도 안 돼 깨진 셈이다 (→ [[sources/aitimes-217196|#58 AI타임스 Fable 5.2]]).
+
+> **후속(2026-12).** 2026-12에는 GPT-6.3 Astra(12-11)와 Claude Opus 5.6·Sonnet 5.6(12-21)이 열흘 간격으로 나왔다. OpenAI 표에서도 Fable 5.2는 AA 지수(64.8)와 FrontierCode-AA 2.0(48.8%)에서 1위를 지켰다 (→ [[sources/openai-community-gpt-6-3-astra|#73 GPT-6.3 Astra 공식 발표]]). 이후 비교는 [[analysis/gpt-6-3-astra-vs-claude-5-6|GPT-6.3 Astra와 Claude 5.6 비교]]에 있다.
 
 ## 그래서 언제 Fable 5.2를 쓰나
 
@@ -82,3 +84,4 @@ Anthropic의 권고를 정리하면 이렇다 (→ [[sources/anthropic-fable-myt
 - [[concepts/ai-model-benchmarks|AI 모델 벤치마크 읽는 법]] — 이 표를 읽을 때 걸러야 할 네 가지
 - [[entities/google-gemini|Google Gemini]] — 직접 경쟁자
 - [[entities/claude-opus|Claude Opus]] — 단가 절반의 기본 선택지
+- [[analysis/gpt-6-3-astra-vs-claude-5-6|GPT-6.3 Astra와 Claude 5.6 비교]] — 한 달 뒤(2026-12) 후속 비교

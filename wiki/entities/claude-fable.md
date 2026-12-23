@@ -2,8 +2,8 @@
 title: Claude Fable
 type: entity
 created: 2026-12-01
-updated: 2026-12-07
-sources: [anthropic-fable-mythos-5-2, aitimes-217196, artificialanalysis-fable-5-2-vs-gemini-4-carbon, youtube-rCl_DAxP2cI]
+updated: 2026-12-23
+sources: [anthropic-fable-mythos-5-2, aitimes-217196, artificialanalysis-fable-5-2-vs-gemini-4-carbon, youtube-rCl_DAxP2cI, openai-community-gpt-6-3-astra, somethingbig-gpt-6-3-review, toloka-gpt-models-2026, anthropic-claude-opus-sonnet-5-6]
 aliases: [Fable, 페이블, Fable 5.2, claude-fable-5-2]
 tags: [클로드, 페이블, AI모델, Anthropic]
 ---
@@ -57,10 +57,19 @@ Anthropic의 권고는 사다리 구조다. 대부분의 코딩·지식 업무�
 
 Fable 5.2는 직접 일하는 대신 **조언자(Advisor)** 나 **지휘자(Orchestrator)** 로 붙일 수도 있다 (→ [[sources/anthropic-fable-mythos-5-2|#57 Fable 5.2 공식 발표]]). 어려운 판단만 Fable이 하고 손 작업은 싼 모델에 맡기는 방식이다. [[concepts/multi-model-workflow|멀티 모델 워크플로우]]의 Opus 플랜·Sonnet 구현 분업과 같은 발상이다.
 
+## 2026-12 신모델들과 나란히 놓으면
+
+한 달 뒤 나온 경쟁 모델들도 Fable 5.2를 비교 기준으로 삼았다. OpenAI 표에서 Fable 5.2는 FrontierCode-AA 2.0(48.8%)과 AA 지능 지수(64.8)에서 GPT-6.3 Astra보다 높다. 나머지 6개에서는 Astra가 앞선다 (→ [[sources/openai-community-gpt-6-3-astra|#73 GPT-6.3 Astra 공식 발표]]). Toloka Arena 도구 사용 신뢰도(5회 연속 성공)에서는 Fable 5.2가 77%로 Astra(74%)보다 높다. 대신 토큰을 약 두 배 썼다 (→ [[sources/toloka-gpt-models-2026|#77 Toloka GPT 라인업]]).
+
+실사용에서는 **영상 편집**이 Fable의 강점으로 남았다. 같은 편집 스킬·같은 영상을 준 비교에서 컷·그래픽·이야기 감각이 GPT-6.3보다 "극적으로" 나았다는 평이다. 반면 건물 붕괴 물리 게임은 GPT-6.3 버전이 더 그럴듯했다 (→ [[sources/somethingbig-gpt-6-3-review|#74 맷 슈머 GPT-6.3 리뷰]]).
+
+> Opus 5.6의 LLM 사전학습 지식 제한은 Fable 5.2와 같은 방식이다. 두 모델 모두 사전학습·모델 구조·커널 작성에 대해 아는 것을 제한하도록 학습됐다고 한다 (→ [[sources/anthropic-claude-opus-sonnet-5-6|#72 Opus·Sonnet 5.6 공식 발표]]).
+
 ## 이 위키에서의 등장
 
 - **2026-11 프런티어 모델 비교의 기준점** — 경쟁 모델과 점수·비용을 나란히 놓은 분석 ([[analysis/fable-5-2-vs-frontier-models|Fable 5.2와 경쟁 모델 비교]])
 - **벤치마크 해석 사례** — 자체 측정·추론 강도·대체 응답이 점수를 어떻게 흔드는지 ([[concepts/ai-model-benchmarks|AI 모델 벤치마크 읽는 법]])
+- **2026-12 신모델의 비교 기준** — GPT-6.3 Astra 발표표의 상대 ([[analysis/gpt-6-3-astra-vs-claude-5-6|GPT-6.3 Astra와 Claude 5.6 비교]])
 - **대규모 서브에이전트 지휘** — 1,000개 이상을 조율한 사례 ([[concepts/subagents-agent-teams|서브에이전트 & 에이전트 팀]])
 - **컴퓨터 유즈 실사용 비교 (2026-09)** — 1회 실측에서 당시 Fable(5.1 추정)은 GPT-6 Astra보다 오클릭이 잦았다. 그림 그리기도 거칠었다 (→ [[sources/youtube-rCl_DAxP2cI|#63 Astra vs Fable 컴퓨터 유즈]]). OSWorld 2.1 표에서는 Fable 5.1이 Astra보다 높아 결과가 엇갈린다 (→ [[sources/anthropic-fable-mythos-5-2|#57 Fable 5.2 공식 발표]]) ([[concepts/computer-use|컴퓨터 유즈]])
 

@@ -2,8 +2,8 @@
 title: 멀티 모델 워크플로우 (Codex 협업)
 type: concept
 created: 2026-06-23
-updated: 2026-12-07
-sources: [youtube-f0hcByvsyjU, youtube-hXlB1QstQ-Y, youtube-6MYZ7fMhKPY, anthropic-fable-mythos-5-2, aitimes-217196, youtube-O_hDTzkByG0]
+updated: 2026-12-23
+sources: [youtube-f0hcByvsyjU, youtube-hXlB1QstQ-Y, youtube-6MYZ7fMhKPY, anthropic-fable-mythos-5-2, aitimes-217196, youtube-O_hDTzkByG0, somethingbig-gpt-6-3-review]
 tags: [멀티모델, 코덱스, 모델조합, 비용절감, 적대적리뷰]
 ---
 
@@ -67,6 +67,14 @@ Fable 5.2는 조언자(Advisor)나 지휘자(Orchestrator)로 붙일 수도 있�
 
 그 뒤로 그는 Claude가 직접 구현하고 Codex에는 검수를 맡긴다. 위의 "Claude가 만들고 Codex가 리뷰한다" 배치와 같은 결론이다. 다만 한 사람의 단일 사례(화자 일화)라 일반화는 이르다. 지휘와 구현을 나누는 것 자체의 위험은 [[concepts/subagents-agent-teams|서브에이전트 & 에이전트 팀]]의 의존성 기준에서 다룬다.
 
+### 반대 사례 — Opus 지휘, GPT-6.3 실행 (2026-12)
+
+같은 "Claude 지휘·OpenAI 모델 실행" 배치가 다른 사람에게는 최선이었다. 맷 슈머는 Opus 에이전트가 [[entities/gpt-astra|GPT Astra]] 6.3 에이전트들에게 작업 지시서를 쓰게 했다. 결과가 오면 Opus가 원래 요청을 다시 읽고, 만든 것을 직접 써 보고, 재작업을 돌려보냈다 (→ [[sources/somethingbig-gpt-6-3-review|#74 맷 슈머 GPT-6.3 리뷰]]).
+
+그가 꼽은 이유는 역할 분담이다. 6.3은 개별 과제에 더 똑똑하지만 목표에서 자주 벗어난다. Opus는 전체를 괤도에 붙잡아 둬다. 6.3 단독 지속 모드도 꽤 통했지만 Opus→6.3 구성이 "훨씬 낫다"고 한다 (→ [[sources/somethingbig-gpt-6-3-review|#74 맷 슈머 GPT-6.3 리뷰]]).
+
+> **모순 플래그.** 위 일화에서는 Claude 지휘 구성이 검증을 빠뜨렸고, 이 사례에서는 지휘자가 결과물을 직접 써 보며 검증했다. 갈린 지점은 모델 조합보다 **지휘자에게 검증을 시켰는가**로 보인다. 다만 둘 다 한 사람의 사례이고 모델 세대도 다르다. 두 입장을 모두 남긴다.
+
 ## 긴장③: Codex 병행 vs 보리스의 "바닐라 세팅"
 
 이 주제에는 위키에 기록된 핵심 긴장 중 하나가 걸려 있다.
@@ -79,5 +87,6 @@ Fable 5.2는 조언자(Advisor)나 지휘자(Orchestrator)로 붙일 수도 있�
 ## 함께 읽기
 - [[concepts/verification-automation|검증 자동화]] — 생성·검증 분리와 적대적 리뷰의 상위 개념
 - [[entities/codex|Codex]] — 협업 대상 모델
+- [[analysis/gpt-6-3-astra-vs-claude-5-6|GPT-6.3 Astra와 Claude 5.6 비교]] — 2026-12 모델별 강점과 조합 제안
 - [[entities/boris-cherny|보리스 체르니]] — "바닐라 세팅" 발언의 주인공
 - [[concepts/harness-engineering|하네스 엔지니어링]] — 인간 개입 최소화라는 같은 목표

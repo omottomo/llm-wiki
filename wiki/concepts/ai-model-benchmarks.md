@@ -2,8 +2,8 @@
 title: AI 모델 벤치마크 읽는 법
 type: concept
 created: 2026-12-01
-updated: 2026-12-07
-sources: [anthropic-fable-mythos-5-2, aitimes-217196, artificialanalysis-fable-5-2-vs-gemini-4-carbon, youtube-fWb6j9N6Q6Q, youtube-bjM4BaHZlk0, youtube-rCl_DAxP2cI]
+updated: 2026-12-23
+sources: [anthropic-fable-mythos-5-2, aitimes-217196, artificialanalysis-fable-5-2-vs-gemini-4-carbon, youtube-fWb6j9N6Q6Q, youtube-bjM4BaHZlk0, youtube-rCl_DAxP2cI, openai-community-gpt-6-3-astra, anthropic-claude-opus-sonnet-5-6, toloka-gpt-models-2026]
 aliases: [AI benchmark, LLM benchmark, reasoning effort]
 tags: [벤치마크, AI모델, 비용절감]
 ---
@@ -29,14 +29,34 @@ tags: [벤치마크, AI모델, 비용절감]
 |---|---|---|
 | 측정 주체 | 회사 자체 측정인가, 제3자 측정인가 | 공식 표는 대부분 자체 측정, 외부 기관은 검토하지 않았다고 각주에 명시 |
 | 추론 강도(effort) | 모델이 답하기 전에 얼마나 오래 생각하게 했나 | Low~Max 5단계, Max 65점·Medium 56점 |
-| 대체 응답(fallback) | 안전장치에 걸린 질문을 다른 모델이 대신 답했나 | Artificial Analysis는 기본 대체 응답을 켠 채 측정 |
+| 대체 응답(fallback) | 안전장치에 걸린 질문을 다른 모델이 대신 답했나 | Artificial Analysis는 기본 대체 응답을 켠 채 측정. 2026-12 Opus 5.6은 분야별로 Opus 5·Opus 5.5로 넘긴다 |
 | 과제당 비용 | 그 점수를 내는 데 실제로 든 돈 | Max $26.54, Medium $3.80 |
 
-(→ [[sources/anthropic-fable-mythos-5-2|#57 Fable 5.2 공식 발표]]·[[sources/artificialanalysis-fable-5-2-vs-gemini-4-carbon|#59 AA Fable 대 Gemini 비교]])
+(→ [[sources/anthropic-fable-mythos-5-2|#57 Fable 5.2 공식 발표]]·[[sources/artificialanalysis-fable-5-2-vs-gemini-4-carbon|#59 AA Fable 대 Gemini 비교]]·[[sources/anthropic-claude-opus-sonnet-5-6|#72 Opus·Sonnet 5.6 공식 발표]])
 
 **추론 강도**가 특히 중요하다. 같은 모델이라도 오래 생각하게 하면 점수가 오르고 토큰과 시간이 늘어난다. Fable 5.2는 Max에서 과제당 41.7분, Low에서 5.5분이 걸렸다 (→ [[sources/artificialanalysis-fable-5-2-vs-gemini-4-carbon|#59 AA Fable 대 Gemini 비교]]). 비유하자면 시험 시간을 무제한으로 준 학생과 10분만 준 학생의 점수를 나란히 놓는 셈이다.
 
 **벤치마크 버전**도 맞춰 봐야 한다. 같은 GPT-6 Astra라도 OpenAI 발표는 OSWorld 2.0 기준 72.6%를, Anthropic 비교표는 OSWorld 2.1 기준 79.5%를 적었다 (→ [[sources/youtube-rCl_DAxP2cI|#63 Astra vs Fable 컴퓨터 유즈]]·[[sources/anthropic-fable-mythos-5-2|#57 Fable 5.2 공식 발표]]). 버전이 다른 점수는 나란히 놓으면 안 된다.
+
+### 두 회사 표에서 같은 모델이 다른 점수를 받는다 (2026-12)
+
+2026-12에는 이 문제가 더 또렷해졌다. OpenAI와 Anthropic이 열흘 간격으로 낸 표에 GPT-6.3 Astra가 둘 다 실렸다. 그런데 값이 다르다.
+
+| GPT-6.3 Astra | OpenAI 표 | Anthropic 표 |
+|---|---|---|
+| AA 지능 지수 | 64.0 (버전 미표기) | 61 (v5.1) |
+| FrontierCode | 48.4% (FrontierCode-AA 2.0) | 44.1% (FrontierCode 2.0 Main) |
+| Terminal-Bench 4.1 | 67.3% | 67.3% |
+
+(→ [[sources/openai-community-gpt-6-3-astra|#73 GPT-6.3 Astra 공식 발표]]·[[sources/anthropic-claude-opus-sonnet-5-6|#72 Opus·Sonnet 5.6 공식 발표]])
+
+이름이 비슷해도 지수 버전·벤치마크 변형이 다르면 다른 시험이다. 반면 같은 표기인데도 값이 어긋나는 경우도 있다. Gemini 4 Neon의 Terminal-Bench 4.1은 OpenAI 표 61.2%, Anthropic 표 65.2%다. 설정이 다르다고 추정할 수밖에 없다. 자세한 대조표는 [[analysis/gpt-6-3-astra-vs-claude-5-6|GPT-6.3 Astra와 Claude 5.6 비교]]에 있다.
+
+> 두 표의 공통점도 봐 둘 만하다. OpenAI 표에서는 Astra가 8개 중 6개 1위, Anthropic 표에서는 Opus 5.6이 대부분 1위다. 각자 자기 모델이 이기는 시험을 골랐다고 보면 된다.
+
+### 최고점과 신뢰도는 다른 척도다
+
+제작사 표는 대개 한 번의 최고 점수다. Toloka Arena는 같은 과제를 5번 모두 풀어야 통과(pass^5)로 친다. 이 기준에서는 Fable 5.2 77%, Opus 5.5 75%, GPT-6.3 Astra 74%로 순서가 바뀐다 (→ [[sources/toloka-gpt-models-2026|#77 Toloka GPT 라인업]]). 쉽게 말하면 "한 번 잘하느냐"와 "매번 잘하느냐"는 다른 질문이다. 다만 Toloka도 자기 벤치마크를 소개하는 입장이다.
 
 ## 단가가 아니라 과제당 비용
 

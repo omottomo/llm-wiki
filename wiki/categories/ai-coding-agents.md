@@ -2,7 +2,7 @@
 title: AI 코딩 에이전트 — 카테고리
 type: overview
 created: 2026-09-22
-updated: 2026-12-07
+updated: 2026-12-23
 sources: []
 tags: [카테고리, 하네스엔지니어링, 에이전틱코딩, AI코딩]
 ---
@@ -53,8 +53,10 @@ tags: [카테고리, 하네스엔지니어링, 에이전틱코딩, AI코딩]
 - [[entities/openai|OpenAI]] — Codex/GPT 개발사
 - [[entities/claude-fable|Claude Fable]] — Anthropic 최상위 모델. 5.2에서 무엇이 좋아졌나
 - [[entities/claude-mythos|Claude Mythos]] — Fable과 같은 모델의 검증 기관 전용판
-- [[entities/claude-opus|Claude Opus]] — Anthropic이 기본값으로 권하는 모델, 단가는 Fable의 절반
-- [[entities/google-gemini|Google Gemini]] — Gemini 4 Carbon, Fable 5.2의 직접 경쟁자
+- [[entities/claude-opus|Claude Opus]] — Anthropic이 기본값으로 권하는 모델, 단가는 Fable의 절반. 5.6에서 무엇이 좋아지고 무엇이 막히나
+- [[entities/claude-sonnet|Claude Sonnet]] — Opus 절반 단가의 중간 모델. 5.6은 무료 플랜 기본이자 "일상 주력으로 쓸 만한 첫 Sonnet"
+- [[entities/gpt-astra|GPT Astra]] — OpenAI 최상위 등급 모델. Astra·Sol·Terra·Luna 이름 체계와 6.3의 오디오·영상·지속 모드
+- [[entities/google-gemini|Google Gemini]] — Gemini 4 Carbon, Fable 5.2의 직접 경쟁자. 2026-12 표의 Gemini 4 Neon·Helium도
 - [[entities/artificial-analysis|Artificial Analysis]] — 모델을 같은 조건에서 재는 독립 벤치마크 기관
 - [[entities/vercel|Vercel]] — skills.sh 출시 주체
 - [[entities/andrej-karpathy|안드레이 카파시]] — Karpathy 가이드라인/65줄 CLAUDE.md 저자(자막상 "André Capaci" 오인식)
@@ -69,6 +71,7 @@ tags: [카테고리, 하네스엔지니어링, 에이전틱코딩, AI코딩]
 - [[analysis/claude-md-decision-guide|CLAUDE.md 결정 가이드]] — 모순①(삭제 vs 3배)의 실천 가이드화
 - [[analysis/workflow-selection-guide|워크플로우 선택 가이드]] — 채팅/스킬/서브에이전트/배치/다이나믹/Goal 비교
 - [[analysis/fable-5-2-vs-frontier-models|Fable 5.2와 경쟁 모델 비교]] — 전작·Opus 5.5·GPT-6 Astra·Gemini 4 Carbon 대비 점수와 과제당 비용(2026-11)
+- [[analysis/gpt-6-3-astra-vs-claude-5-6|GPT-6.3 Astra와 Claude 5.6 비교]] — 양사 발표표의 점수 어긋남, 전작 대비 변화, 출시 직후 사용기(2026-12)
 
 ## 출처
 - [[sources/youtube-HnvitMTkXro|#1 LLM 설명]] — 트랜스포머·어텐션·RLHF 기초(요약 버전)
@@ -105,6 +108,12 @@ tags: [카테고리, 하네스엔지니어링, 에이전틱코딩, AI코딩]
 - [[sources/youtube-rCl_DAxP2cI|#63 Astra vs Fable 컴퓨터 유즈]] — 2026-12-07 흡수, 코드팩토리. GPT-6 Astra와 Claude Fable의 컴퓨터 유즈 1회 실측(Krita·Numbers·Keynote)
 - [[sources/youtube-7W0ec_bzDy0|#64 설계 문서 논쟁]] — 2026-12-07 흡수, 코딩하는기술사. Michael Lynch의 설계 문서 글과 Hacker News 논쟁 소개
 - [[sources/youtube-q60uZq14aoo|#69 AI 도입 조직의 문제]] — 2026-12-07 흡수, 하조은. 강남언니 CCO가 말하는 사내 AX 확산과 부작용(권한 요청 폭주), 보안·Productify 스킬
+- [[sources/anthropic-claude-opus-sonnet-5-6|#72 Opus·Sonnet 5.6 공식 발표]] — 2026-12-23 흡수, Anthropic. 벤치마크·가격·분야별 대체 응답 안전장치·정렬 수치
+- [[sources/openai-community-gpt-6-3-astra|#73 GPT-6.3 Astra 공식 발표]] — 2026-12-23 흡수, OpenAI 커뮤니티 공지. 벤치마크·오디오·영상·지속 모드·가격과 첫 댓글
+- [[sources/somethingbig-gpt-6-3-review|#74 맷 슈머 GPT-6.3 리뷰]] — 2026-12-23 흡수, 맷 슈머. 3,000억 토큰 사용기, Opus 지휘·6.3 실행 구성
+- [[sources/mindstudio-claude-opus-5-6-review|#75 MindStudio Opus 5.6 실사용]] — 2026-12-23 흡수, MindStudio. 게임·3D 제작과 느림·허락 요청·환각 불만
+- [[sources/projetcelsius-opus-5-6-reviews|#76 Opus 5.6 첫 사용자 반응]] — 2026-12-23 흡수, Projet Celsius. 출시 첫날 후기 정리, 오차단·취향·비용 논쟁(Reddit 미확인)
+- [[sources/toloka-gpt-models-2026|#77 Toloka GPT 라인업]] — 2026-12-23 흡수, Toloka. GPT 이름 체계·Astra 계보·가격과 Toloka Arena 도구 사용 점수
 
 ## 함께 보기
 - [[categories/ai-foundations|AI 원리와 모델]] — LLM 작동 원리, RAG, 오픈 모델 등 이 주제의 바탕
